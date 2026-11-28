@@ -1,15 +1,972 @@
 {
-  "status": "import in progress",
-  "expectedAlbums": 227,
-  "expectedImages": 11546,
-  "indexed": {
-    "schemaVersion": 1,
-    "repository": "menggou1/chunmomo-gallery",
-    "updatedAt": "2026-11-28T08:40:25Z",
-    "albumCount": 58,
-    "imageCount": 2327,
-    "totalBytes": 417934950,
-    "uniqueImageCount": 2285
+  "repository": "menggou1/chunmomo-gallery",
+  "totals": {
+    "albums": 160,
+    "images": 7169,
+    "bytes": 1256412856,
+    "uniqueImages": 6172
   },
-  "verification": "Each indexed attachment was verified during upload; final remote reconciliation is pending."
+  "albums": [
+    {
+      "id": "001",
+      "releaseId": 461406665,
+      "images": 47,
+      "verified": true
+    },
+    {
+      "id": "002",
+      "releaseId": 461407115,
+      "images": 11,
+      "verified": true
+    },
+    {
+      "id": "003",
+      "releaseId": 461407441,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "004",
+      "releaseId": 461407523,
+      "images": 46,
+      "verified": true
+    },
+    {
+      "id": "005",
+      "releaseId": 461407617,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "006",
+      "releaseId": 461407690,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "007",
+      "releaseId": 461407665,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "008",
+      "releaseId": 461408477,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "009",
+      "releaseId": 461408490,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "010",
+      "releaseId": 461408612,
+      "images": 45,
+      "verified": true
+    },
+    {
+      "id": "011",
+      "releaseId": 461408597,
+      "images": 16,
+      "verified": true
+    },
+    {
+      "id": "012",
+      "releaseId": 461408683,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "013",
+      "releaseId": 461408692,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "014",
+      "releaseId": 461408675,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "015",
+      "releaseId": 461408816,
+      "images": 50,
+      "verified": true
+    },
+    {
+      "id": "016",
+      "releaseId": 461410090,
+      "images": 41,
+      "verified": true
+    },
+    {
+      "id": "017",
+      "releaseId": 461410105,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "018",
+      "releaseId": 461410249,
+      "images": 42,
+      "verified": true
+    },
+    {
+      "id": "019",
+      "releaseId": 461410101,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "020",
+      "releaseId": 461410103,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "021",
+      "releaseId": 461410075,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "022",
+      "releaseId": 461410138,
+      "images": 34,
+      "verified": true
+    },
+    {
+      "id": "023",
+      "releaseId": 461410244,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "024",
+      "releaseId": 461411728,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "025",
+      "releaseId": 461411691,
+      "images": 37,
+      "verified": true
+    },
+    {
+      "id": "026",
+      "releaseId": 461411681,
+      "images": 50,
+      "verified": true
+    },
+    {
+      "id": "027",
+      "releaseId": 461411696,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "028",
+      "releaseId": 461411695,
+      "images": 44,
+      "verified": true
+    },
+    {
+      "id": "029",
+      "releaseId": 461411690,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "030",
+      "releaseId": 461411698,
+      "images": 41,
+      "verified": true
+    },
+    {
+      "id": "031",
+      "releaseId": 461412217,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "032",
+      "releaseId": 461412225,
+      "images": 44,
+      "verified": true
+    },
+    {
+      "id": "033",
+      "releaseId": 461412317,
+      "images": 42,
+      "verified": true
+    },
+    {
+      "id": "034",
+      "releaseId": 461412374,
+      "images": 30,
+      "verified": true
+    },
+    {
+      "id": "035",
+      "releaseId": 461412482,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "036",
+      "releaseId": 461412486,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "037",
+      "releaseId": 461412552,
+      "images": 26,
+      "verified": true
+    },
+    {
+      "id": "038",
+      "releaseId": 461412622,
+      "images": 61,
+      "verified": true
+    },
+    {
+      "id": "039",
+      "releaseId": 461412652,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "040",
+      "releaseId": 461412724,
+      "images": 44,
+      "verified": true
+    },
+    {
+      "id": "041",
+      "releaseId": 461412851,
+      "images": 41,
+      "verified": true
+    },
+    {
+      "id": "042",
+      "releaseId": 461412965,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "043",
+      "releaseId": 461412998,
+      "images": 43,
+      "verified": true
+    },
+    {
+      "id": "044",
+      "releaseId": 461413023,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "045",
+      "releaseId": 461413135,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "046",
+      "releaseId": 461413303,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "047",
+      "releaseId": 461413362,
+      "images": 22,
+      "verified": true
+    },
+    {
+      "id": "048",
+      "releaseId": 461413343,
+      "images": 43,
+      "verified": true
+    },
+    {
+      "id": "049",
+      "releaseId": 461413640,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "050",
+      "releaseId": 461413695,
+      "images": 44,
+      "verified": true
+    },
+    {
+      "id": "051",
+      "releaseId": 461413708,
+      "images": 50,
+      "verified": true
+    },
+    {
+      "id": "052",
+      "releaseId": 461413682,
+      "images": 45,
+      "verified": true
+    },
+    {
+      "id": "053",
+      "releaseId": 461413736,
+      "images": 50,
+      "verified": true
+    },
+    {
+      "id": "054",
+      "releaseId": 461413780,
+      "images": 41,
+      "verified": true
+    },
+    {
+      "id": "055",
+      "releaseId": 461413792,
+      "images": 39,
+      "verified": true
+    },
+    {
+      "id": "056",
+      "releaseId": 461413823,
+      "images": 41,
+      "verified": true
+    },
+    {
+      "id": "057",
+      "releaseId": 461413966,
+      "images": 35,
+      "verified": true
+    },
+    {
+      "id": "058",
+      "releaseId": 461414020,
+      "images": 84,
+      "verified": true
+    },
+    {
+      "id": "059",
+      "releaseId": 461414024,
+      "images": 42,
+      "verified": true
+    },
+    {
+      "id": "060",
+      "releaseId": 461414052,
+      "images": 45,
+      "verified": true
+    },
+    {
+      "id": "061",
+      "releaseId": 461414076,
+      "images": 39,
+      "verified": true
+    },
+    {
+      "id": "062",
+      "releaseId": 461414097,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "063",
+      "releaseId": 461414137,
+      "images": 38,
+      "verified": true
+    },
+    {
+      "id": "064",
+      "releaseId": 461439504,
+      "images": 60,
+      "verified": true
+    },
+    {
+      "id": "065",
+      "releaseId": 461439503,
+      "images": 42,
+      "verified": true
+    },
+    {
+      "id": "066",
+      "releaseId": 461439505,
+      "images": 35,
+      "verified": true
+    },
+    {
+      "id": "067",
+      "releaseId": 461439546,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "068",
+      "releaseId": 461439552,
+      "images": 43,
+      "verified": true
+    },
+    {
+      "id": "069",
+      "releaseId": 461439596,
+      "images": 45,
+      "verified": true
+    },
+    {
+      "id": "070",
+      "releaseId": 461439719,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "071",
+      "releaseId": 461439863,
+      "images": 50,
+      "verified": true
+    },
+    {
+      "id": "072",
+      "releaseId": 461439837,
+      "images": 42,
+      "verified": true
+    },
+    {
+      "id": "073",
+      "releaseId": 461439881,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "074",
+      "releaseId": 461439945,
+      "images": 61,
+      "verified": true
+    },
+    {
+      "id": "075",
+      "releaseId": 461440045,
+      "images": 42,
+      "verified": true
+    },
+    {
+      "id": "076",
+      "releaseId": 461440042,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "077",
+      "releaseId": 461440188,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "078",
+      "releaseId": 461440174,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "079",
+      "releaseId": 461440197,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "080",
+      "releaseId": 461440206,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "081",
+      "releaseId": 461440244,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "082",
+      "releaseId": 461440361,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "083",
+      "releaseId": 461440420,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "084",
+      "releaseId": 461440532,
+      "images": 37,
+      "verified": true
+    },
+    {
+      "id": "085",
+      "releaseId": 461440498,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "086",
+      "releaseId": 461440525,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "087",
+      "releaseId": 461440556,
+      "images": 42,
+      "verified": true
+    },
+    {
+      "id": "088",
+      "releaseId": 461440642,
+      "images": 41,
+      "verified": true
+    },
+    {
+      "id": "089",
+      "releaseId": 461440667,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "090",
+      "releaseId": 461440696,
+      "images": 50,
+      "verified": true
+    },
+    {
+      "id": "091",
+      "releaseId": 461440744,
+      "images": 60,
+      "verified": true
+    },
+    {
+      "id": "092",
+      "releaseId": 461440877,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "093",
+      "releaseId": 461440858,
+      "images": 42,
+      "verified": true
+    },
+    {
+      "id": "094",
+      "releaseId": 461441004,
+      "images": 50,
+      "verified": true
+    },
+    {
+      "id": "095",
+      "releaseId": 461440987,
+      "images": 45,
+      "verified": true
+    },
+    {
+      "id": "096",
+      "releaseId": 461441025,
+      "images": 45,
+      "verified": true
+    },
+    {
+      "id": "097",
+      "releaseId": 461441098,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "098",
+      "releaseId": 461441087,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "099",
+      "releaseId": 461441148,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "100",
+      "releaseId": 461441172,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "101",
+      "releaseId": 461441189,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "102",
+      "releaseId": 461441248,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "103",
+      "releaseId": 461441364,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "104",
+      "releaseId": 461441308,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "105",
+      "releaseId": 461441320,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "107",
+      "releaseId": 461441373,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "108",
+      "releaseId": 461441418,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "109",
+      "releaseId": 461441479,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "110",
+      "releaseId": 461441502,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "111",
+      "releaseId": 461441514,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "112",
+      "releaseId": 461441578,
+      "images": 44,
+      "verified": true
+    },
+    {
+      "id": "113",
+      "releaseId": 461441611,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "114",
+      "releaseId": 461441635,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "115",
+      "releaseId": 461441666,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "116",
+      "releaseId": 461441692,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "117",
+      "releaseId": 461441708,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "118",
+      "releaseId": 461441763,
+      "images": 20,
+      "verified": true
+    },
+    {
+      "id": "119",
+      "releaseId": 461441810,
+      "images": 20,
+      "verified": true
+    },
+    {
+      "id": "120",
+      "releaseId": 461441863,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "121",
+      "releaseId": 461441870,
+      "images": 60,
+      "verified": true
+    },
+    {
+      "id": "122",
+      "releaseId": 461441964,
+      "images": 29,
+      "verified": true
+    },
+    {
+      "id": "123",
+      "releaseId": 461441943,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "125",
+      "releaseId": 461441959,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "126",
+      "releaseId": 461472607,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "127",
+      "releaseId": 461472605,
+      "images": 50,
+      "verified": true
+    },
+    {
+      "id": "129",
+      "releaseId": 461472602,
+      "images": 28,
+      "verified": true
+    },
+    {
+      "id": "130",
+      "releaseId": 461472836,
+      "images": 31,
+      "verified": true
+    },
+    {
+      "id": "131",
+      "releaseId": 461472899,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "132",
+      "releaseId": 461472935,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "133",
+      "releaseId": 461472958,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "134",
+      "releaseId": 461472973,
+      "images": 111,
+      "verified": true
+    },
+    {
+      "id": "135",
+      "releaseId": 461473068,
+      "images": 137,
+      "verified": true
+    },
+    {
+      "id": "136",
+      "releaseId": 461473109,
+      "images": 159,
+      "verified": true
+    },
+    {
+      "id": "137",
+      "releaseId": 461473182,
+      "images": 194,
+      "verified": true
+    },
+    {
+      "id": "138",
+      "releaseId": 461473402,
+      "images": 60,
+      "verified": true
+    },
+    {
+      "id": "139",
+      "releaseId": 461473245,
+      "images": 35,
+      "verified": true
+    },
+    {
+      "id": "140",
+      "releaseId": 461473447,
+      "images": 52,
+      "verified": true
+    },
+    {
+      "id": "141",
+      "releaseId": 461473686,
+      "images": 127,
+      "verified": true
+    },
+    {
+      "id": "142",
+      "releaseId": 461473668,
+      "images": 50,
+      "verified": true
+    },
+    {
+      "id": "143",
+      "releaseId": 461473684,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "144",
+      "releaseId": 461473747,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "145",
+      "releaseId": 461473840,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "146",
+      "releaseId": 461473957,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "147",
+      "releaseId": 461473979,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "148",
+      "releaseId": 461474154,
+      "images": 18,
+      "verified": true
+    },
+    {
+      "id": "149",
+      "releaseId": 461474191,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "150",
+      "releaseId": 461474245,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "151",
+      "releaseId": 461474344,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "152",
+      "releaseId": 461474253,
+      "images": 55,
+      "verified": true
+    },
+    {
+      "id": "153",
+      "releaseId": 461474381,
+      "images": 57,
+      "verified": true
+    },
+    {
+      "id": "154",
+      "releaseId": 461474401,
+      "images": 50,
+      "verified": true
+    },
+    {
+      "id": "155",
+      "releaseId": 461474599,
+      "images": 66,
+      "verified": true
+    },
+    {
+      "id": "156",
+      "releaseId": 461474557,
+      "images": 16,
+      "verified": true
+    },
+    {
+      "id": "158",
+      "releaseId": 461474775,
+      "images": 130,
+      "verified": true
+    },
+    {
+      "id": "160",
+      "releaseId": 461474727,
+      "images": 37,
+      "verified": true
+    },
+    {
+      "id": "161",
+      "releaseId": 461475132,
+      "images": 40,
+      "verified": true
+    },
+    {
+      "id": "162",
+      "releaseId": 461474824,
+      "images": 59,
+      "verified": true
+    },
+    {
+      "id": "164",
+      "releaseId": 461475303,
+      "images": 9,
+      "verified": true
+    },
+    {
+      "id": "166",
+      "releaseId": 461475143,
+      "images": 35,
+      "verified": true
+    },
+    {
+      "id": "169",
+      "releaseId": 461475538,
+      "images": 25,
+      "verified": true
+    }
+  ],
+  "method": "Exact attachment names, count, uploaded state, bytes and server SHA-256; uploads verified against server SHA-256 before index publication; downloads hashed when digest absent or explicitly requested."
 }

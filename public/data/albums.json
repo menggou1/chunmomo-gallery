@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "repository": "menggou1/chunmomo-gallery",
-  "updatedAt": "2026-11-28T08:40:25Z",
+  "updatedAt": "2026-11-28T10:29:51Z",
   "albums": [
     {
       "id": "001",
@@ -676,6 +676,22 @@
       }
     },
     {
+      "id": "043",
+      "name": "蠢沫沫 - NO.043 凌波宅t[43P-456.8M]",
+      "releaseTag": "album-043",
+      "cover": "001.webp",
+      "imageCount": 43,
+      "totalBytes": 8534680,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.043%20%E5%87%8C%E6%B3%A2%E5%AE%85t%5B43P-456.8M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
       "id": "044",
       "name": "蠢沫沫 - NO.044 绿睡衣[40P-461.5M]",
       "releaseTag": "album-044",
@@ -900,6 +916,38 @@
       }
     },
     {
+      "id": "058",
+      "name": "蠢沫沫 - NO.058 私房[84P-861.7M]",
+      "releaseTag": "album-058",
+      "cover": "001.webp",
+      "imageCount": 84,
+      "totalBytes": 9449920,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.058%20%E7%A7%81%E6%88%BF%5B84P-861.7M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "059",
+      "name": "蠢沫沫 - NO.059 死库水[42P-645M]",
+      "releaseTag": "album-059",
+      "cover": "001.webp",
+      "imageCount": 42,
+      "totalBytes": 10124858,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.059%20%E6%AD%BB%E5%BA%93%E6%B0%B4%5B42P-645M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
       "id": "060",
       "name": "蠢沫沫 - NO.060 体操服红[45P-420.7M]",
       "releaseTag": "album-060",
@@ -916,6 +964,22 @@
       }
     },
     {
+      "id": "061",
+      "name": "蠢沫沫 - NO.061 体操服蓝[39P-436M]",
+      "releaseTag": "album-061",
+      "cover": "001.webp",
+      "imageCount": 39,
+      "totalBytes": 4443620,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.061%20%E4%BD%93%E6%93%8D%E6%9C%8D%E8%93%9D%5B39P-436M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
       "id": "062",
       "name": "蠢沫沫 - NO.062 天台jk[40P-443.7M]",
       "releaseTag": "album-062",
@@ -926,6 +990,1574 @@
       "provenance": {
         "redistributable": true,
         "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.062%20%E5%A4%A9%E5%8F%B0jk%5B40P-443.7M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "063",
+      "name": "蠢沫沫 - NO.063 透明[38P-382.1M]",
+      "releaseTag": "album-063",
+      "cover": "001.webp",
+      "imageCount": 38,
+      "totalBytes": 7381992,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.063%20%E9%80%8F%E6%98%8E%5B38P-382.1M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "064",
+      "name": "蠢沫沫 - NO.064 透明护士[60P-708.2M]",
+      "releaseTag": "album-064",
+      "cover": "001.webp",
+      "imageCount": 60,
+      "totalBytes": 7787756,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.064%20%E9%80%8F%E6%98%8E%E6%8A%A4%E5%A3%AB%5B60P-708.2M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "065",
+      "name": "蠢沫沫 - NO.065 透明女仆自拍[42P-55.8M]",
+      "releaseTag": "album-065",
+      "cover": "001.webp",
+      "imageCount": 42,
+      "totalBytes": 11055298,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.065%20%E9%80%8F%E6%98%8E%E5%A5%B3%E4%BB%86%E8%87%AA%E6%8B%8D%5B42P-55.8M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "066",
+      "name": "蠢沫沫 - NO.066 兔女郎[35P-511.5M]",
+      "releaseTag": "album-066",
+      "cover": "001.webp",
+      "imageCount": 35,
+      "totalBytes": 11054316,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.066%20%E5%85%94%E5%A5%B3%E9%83%8E%5B35P-511.5M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "067",
+      "name": "蠢沫沫 - NO.067 兔子[40P-459.5M]",
+      "releaseTag": "album-067",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 6728764,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.067%20%E5%85%94%E5%AD%90%5B40P-459.5M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "068",
+      "name": "蠢沫沫 - NO.068 卫宫美游[43P-423.8M]",
+      "releaseTag": "album-068",
+      "cover": "001.webp",
+      "imageCount": 43,
+      "totalBytes": 7983594,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.068%20%E5%8D%AB%E5%AE%AB%E7%BE%8E%E6%B8%B8%5B43P-423.8M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "069",
+      "name": "蠢沫沫 - NO.069 吾妻旗袍[45P-606.3M]",
+      "releaseTag": "album-069",
+      "cover": "001.webp",
+      "imageCount": 45,
+      "totalBytes": 7239006,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.069%20%E5%90%BE%E5%A6%BB%E6%97%97%E8%A2%8D%5B45P-606.3M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "070",
+      "name": "蠢沫沫 - NO.070 项圈[40P-532.4M]",
+      "releaseTag": "album-070",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 8546852,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.070%20%E9%A1%B9%E5%9C%88%5B40P-532.4M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "071",
+      "name": "蠢沫沫 - NO.071 修女×护士[50P-1.29G]",
+      "releaseTag": "album-071",
+      "cover": "001.webp",
+      "imageCount": 50,
+      "totalBytes": 10164562,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.071%20%E4%BF%AE%E5%A5%B3%C3%97%E6%8A%A4%E5%A3%AB%5B50P-1.29G%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "072",
+      "name": "蠢沫沫 - NO.072 学生服[42P-478.7M]",
+      "releaseTag": "album-072",
+      "cover": "001.webp",
+      "imageCount": 42,
+      "totalBytes": 6044256,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.072%20%E5%AD%A6%E7%94%9F%E6%9C%8D%5B42P-478.7M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "073",
+      "name": "蠢沫沫 - NO.073 贞德[40P-344.8M]",
+      "releaseTag": "album-073",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 3886622,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.073%20%E8%B4%9E%E5%BE%B7%5B40P-344.8M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "074",
+      "name": "蠢沫沫 - NO.074 棕透明女仆[61P-630.7M]",
+      "releaseTag": "album-074",
+      "cover": "001.webp",
+      "imageCount": 61,
+      "totalBytes": 13940622,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.074%20%E6%A3%95%E9%80%8F%E6%98%8E%E5%A5%B3%E4%BB%86%5B61P-630.7M%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "075",
+      "name": "蠢沫沫 - NO.075 护士姐姐 [42P-551MB]",
+      "releaseTag": "album-075",
+      "cover": "001.webp",
+      "imageCount": 42,
+      "totalBytes": 7364644,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.075%20%E6%8A%A4%E5%A3%AB%E5%A7%90%E5%A7%90%20%5B42P-551MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "076",
+      "name": "蠢沫沫 - NO.076 佩蒂睡衣 [40P-545MB]",
+      "releaseTag": "album-076",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 4280644,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.076%20%E4%BD%A9%E8%92%82%E7%9D%A1%E8%A1%A3%20%5B40P-545MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "077",
+      "name": "蠢沫沫 - NO.077 绷带猫 [40P-559MB]",
+      "releaseTag": "album-077",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 10304994,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.077%20%E7%BB%B7%E5%B8%A6%E7%8C%AB%20%5B40P-559MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "078",
+      "name": "蠢沫沫 - NO.078 恶魔 [40P-543MB]",
+      "releaseTag": "album-078",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 6621246,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.078%20%E6%81%B6%E9%AD%94%20%5B40P-543MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "079",
+      "name": "蠢沫沫 - NO.079 兔子 [40P-459MB]",
+      "releaseTag": "album-079",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 6728764,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.079%20%E5%85%94%E5%AD%90%20%5B40P-459MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "080",
+      "name": "蠢沫沫 - NO.080 白猫 [40P-430MB]",
+      "releaseTag": "album-080",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 6086642,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.080%20%E7%99%BD%E7%8C%AB%20%5B40P-430MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "081",
+      "name": "蠢沫沫 - NO.081 衬衫 [40P-445MB]",
+      "releaseTag": "album-081",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 4185040,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.081%20%E8%A1%AC%E8%A1%AB%20%5B40P-445MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "082",
+      "name": "蠢沫沫 - NO.082 粉内衣 [40P-279MB]",
+      "releaseTag": "album-082",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 4076024,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.082%20%E7%B2%89%E5%86%85%E8%A1%A3%20%5B40P-279MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "083",
+      "name": "蠢沫沫 - NO.083 粉睡衣 [40P-479MB]",
+      "releaseTag": "album-083",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 2653354,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.083%20%E7%B2%89%E7%9D%A1%E8%A1%A3%20%5B40P-479MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "084",
+      "name": "蠢沫沫 - NO.084 黑白女仆 [37P-488MB]",
+      "releaseTag": "album-084",
+      "cover": "001.webp",
+      "imageCount": 37,
+      "totalBytes": 6004814,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.084%20%E9%BB%91%E7%99%BD%E5%A5%B3%E4%BB%86%20%5B37P-488MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "085",
+      "name": "蠢沫沫 - NO.085 黑睡裙 [40P-523MB]",
+      "releaseTag": "album-085",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 6684716,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.085%20%E9%BB%91%E7%9D%A1%E8%A3%99%20%5B40P-523MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "086",
+      "name": "蠢沫沫 - NO.086 狐狸 [40P-508MB]",
+      "releaseTag": "album-086",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 8978780,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.086%20%E7%8B%90%E7%8B%B8%20%5B40P-508MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "087",
+      "name": "蠢沫沫 - NO.087 婚纱 [42P-408MB]",
+      "releaseTag": "album-087",
+      "cover": "001.webp",
+      "imageCount": 42,
+      "totalBytes": 7862108,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.087%20%E5%A9%9A%E7%BA%B1%20%5B42P-408MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "088",
+      "name": "蠢沫沫 - NO.088 可畏泳装 [41P-594MB]",
+      "releaseTag": "album-088",
+      "cover": "001.webp",
+      "imageCount": 41,
+      "totalBytes": 10944440,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.088%20%E5%8F%AF%E7%95%8F%E6%B3%B3%E8%A3%85%20%5B41P-594MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "089",
+      "name": "蠢沫沫 - NO.089 连体毛衣 [40P-355MB]",
+      "releaseTag": "album-089",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 5490460,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.089%20%E8%BF%9E%E4%BD%93%E6%AF%9B%E8%A1%A3%20%5B40P-355MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "090",
+      "name": "蠢沫沫 - NO.090 奶牛比基尼 [50P-601MB]",
+      "releaseTag": "album-090",
+      "cover": "001.webp",
+      "imageCount": 50,
+      "totalBytes": 5852754,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.090%20%E5%A5%B6%E7%89%9B%E6%AF%94%E5%9F%BA%E5%B0%BC%20%5B50P-601MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "091",
+      "name": "蠢沫沫 - NO.091 透明护士 [60P-708MB]",
+      "releaseTag": "album-091",
+      "cover": "001.webp",
+      "imageCount": 60,
+      "totalBytes": 7787756,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.091%20%E9%80%8F%E6%98%8E%E6%8A%A4%E5%A3%AB%20%5B60P-708MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "092",
+      "name": "蠢沫沫 - NO.092 项圈 [40P-532MB]",
+      "releaseTag": "album-092",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 8546852,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.092%20%E9%A1%B9%E5%9C%88%20%5B40P-532MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "093",
+      "name": "蠢沫沫 - NO.093 学生服 [42P-478MB]",
+      "releaseTag": "album-093",
+      "cover": "001.webp",
+      "imageCount": 42,
+      "totalBytes": 6044256,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.093%20%E5%AD%A6%E7%94%9F%E6%9C%8D%20%5B42P-478MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "094",
+      "name": "蠢沫沫 - NO.094 修女×护士 [50P-1.29GB]",
+      "releaseTag": "album-094",
+      "cover": "001.webp",
+      "imageCount": 50,
+      "totalBytes": 10164562,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.094%20%E4%BF%AE%E5%A5%B3%C3%97%E6%8A%A4%E5%A3%AB%20%5B50P-1.29GB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "095",
+      "name": "蠢沫沫 - NO.095 吾妻旗袍 [45P-606MB]",
+      "releaseTag": "album-095",
+      "cover": "001.webp",
+      "imageCount": 45,
+      "totalBytes": 7239006,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.095%20%E5%90%BE%E5%A6%BB%E6%97%97%E8%A2%8D%20%5B45P-606MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "096",
+      "name": "蠢沫沫 - NO.096 绵羊 [45P-464MB]",
+      "releaseTag": "album-096",
+      "cover": "001.webp",
+      "imageCount": 45,
+      "totalBytes": 5232590,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.096%20%E7%BB%B5%E7%BE%8A%20%5B45P-464MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "097",
+      "name": "蠢沫沫 - NO.097 红内衣 [40P-301MB]",
+      "releaseTag": "album-097",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 6212596,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.097%20%E7%BA%A2%E5%86%85%E8%A1%A3%20%5B40P-301MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "098",
+      "name": "蠢沫沫 - NO.098 毛披肩 [40P-463MB]",
+      "releaseTag": "album-098",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 7036542,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.098%20%E6%AF%9B%E6%8A%AB%E8%82%A9%20%5B40P-463MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "099",
+      "name": "蠢沫沫 - NO.099 制服 [41P-473MB]",
+      "releaseTag": "album-099",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 7255744,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.099%20%E5%88%B6%E6%9C%8D%20%5B41P-473MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "100",
+      "name": "蠢沫沫 - NO.100 牛仔衣 [40P-442MB]",
+      "releaseTag": "album-100",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 10880300,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.100%20%E7%89%9B%E4%BB%94%E8%A1%A3%20%5B40P-442MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "101",
+      "name": "蠢沫沫 - NO.101 甘古特 [40P-527MB]",
+      "releaseTag": "album-101",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 9349254,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.101%20%E7%94%98%E5%8F%A4%E7%89%B9%20%5B40P-527MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "102",
+      "name": "蠢沫沫 - NO.102 赫葵特 [40P-481MB]",
+      "releaseTag": "album-102",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 5045950,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.102%20%E8%B5%AB%E8%91%B5%E7%89%B9%20%5B40P-481MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "103",
+      "name": "蠢沫沫 - NO.103 灰露背毛衣 [40P-562MB]",
+      "releaseTag": "album-103",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 10762366,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.103%20%E7%81%B0%E9%9C%B2%E8%83%8C%E6%AF%9B%E8%A1%A3%20%5B40P-562MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "104",
+      "name": "蠢沫沫 - NO.104 恰巴耶夫原皮 [40P-479MB]",
+      "releaseTag": "album-104",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 8573192,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.104%20%E6%81%B0%E5%B7%B4%E8%80%B6%E5%A4%AB%E5%8E%9F%E7%9A%AE%20%5B40P-479MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "105",
+      "name": "蠢沫沫 - NO.105 雅儿贝德原皮 [40P-459MB]",
+      "releaseTag": "album-105",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 8923844,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.105%20%E9%9B%85%E5%84%BF%E8%B4%9D%E5%BE%B7%E5%8E%9F%E7%9A%AE%20%5B40P-459MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "107",
+      "name": "蠢沫沫 - NO.107 漆皮女仆 [40P-541MB]",
+      "releaseTag": "album-107",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 7203982,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.107%20%E6%BC%86%E7%9A%AE%E5%A5%B3%E4%BB%86%20%5B40P-541MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "108",
+      "name": "蠢沫沫 - NO.108 透明体操服 [40P-260MB]",
+      "releaseTag": "album-108",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 3305378,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.108%20%E9%80%8F%E6%98%8E%E4%BD%93%E6%93%8D%E6%9C%8D%20%5B40P-260MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "109",
+      "name": "蠢沫沫 - NO.109 毛衣兔子（大象套套） [40P-426MB]",
+      "releaseTag": "album-109",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 4564922,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.109%20%E6%AF%9B%E8%A1%A3%E5%85%94%E5%AD%90%EF%BC%88%E5%A4%A7%E8%B1%A1%E5%A5%97%E5%A5%97%EF%BC%89%20%5B40P-426MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "110",
+      "name": "蠢沫沫 - NO.110 赫斯提亚兔女郎 [40P-498MB]",
+      "releaseTag": "album-110",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 9196162,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.110%20%E8%B5%AB%E6%96%AF%E6%8F%90%E4%BA%9A%E5%85%94%E5%A5%B3%E9%83%8E%20%5B40P-498MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "111",
+      "name": "蠢沫沫 - NO.111 花花牛 [40P-451MB]",
+      "releaseTag": "album-111",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 3245700,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.111%20%E8%8A%B1%E8%8A%B1%E7%89%9B%20%5B40P-451MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "112",
+      "name": "蠢沫沫 - NO.112 香子兰 [44P-556MB]",
+      "releaseTag": "album-112",
+      "cover": "001.webp",
+      "imageCount": 44,
+      "totalBytes": 6959072,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.112%20%E9%A6%99%E5%AD%90%E5%85%B0%20%5B44P-556MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "113",
+      "name": "蠢沫沫 - NO.113 杨玉环二破 [40P-548MB]",
+      "releaseTag": "album-113",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 8481482,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.113%20%E6%9D%A8%E7%8E%89%E7%8E%AF%E4%BA%8C%E7%A0%B4%20%5B40P-548MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "114",
+      "name": "蠢沫沫 - NO.114 蝴蝶结内衣 [40P-387MB]",
+      "releaseTag": "album-114",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 3801266,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.114%20%E8%9D%B4%E8%9D%B6%E7%BB%93%E5%86%85%E8%A1%A3%20%5B40P-387MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "115",
+      "name": "蠢沫沫 - NO.115 雅儿贝德毛衣 [40P-432MB]",
+      "releaseTag": "album-115",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 9793766,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.115%20%E9%9B%85%E5%84%BF%E8%B4%9D%E5%BE%B7%E6%AF%9B%E8%A1%A3%20%5B40P-432MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "116",
+      "name": "蠢沫沫 - NO.116 小僵尸 [40P-511MB]",
+      "releaseTag": "album-116",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 10961674,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.116%20%E5%B0%8F%E5%83%B5%E5%B0%B8%20%5B40P-511MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "117",
+      "name": "蠢沫沫 - NO.117 黄内衣 [40P-258MB]",
+      "releaseTag": "album-117",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 4793836,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.117%20%E9%BB%84%E5%86%85%E8%A1%A3%20%5B40P-258MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "118",
+      "name": "蠢沫沫 - NO.118 尼尔纪元 白花嫁 [20P-175MB]",
+      "releaseTag": "album-118",
+      "cover": "001.webp",
+      "imageCount": 20,
+      "totalBytes": 3743258,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.118%20%E5%B0%BC%E5%B0%94%E7%BA%AA%E5%85%83%20%E7%99%BD%E8%8A%B1%E5%AB%81%20%5B20P-175MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "119",
+      "name": "蠢沫沫 - NO.119 尼尔纪元 黑花嫁 [20P-236MB]",
+      "releaseTag": "album-119",
+      "cover": "001.webp",
+      "imageCount": 20,
+      "totalBytes": 5004222,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.119%20%E5%B0%BC%E5%B0%94%E7%BA%AA%E5%85%83%20%E9%BB%91%E8%8A%B1%E5%AB%81%20%5B20P-236MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "120",
+      "name": "蠢沫沫 - NO.120 碧蓝航线加贺 [40P-488MB]",
+      "releaseTag": "album-120",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 7977530,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.120%20%E7%A2%A7%E8%93%9D%E8%88%AA%E7%BA%BF%E5%8A%A0%E8%B4%BA%20%5B40P-488MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "121",
+      "name": "蠢沫沫 - NO.121 透明巫女 [60P1V-1.16GB]",
+      "releaseTag": "album-121",
+      "cover": "001.webp",
+      "imageCount": 60,
+      "totalBytes": 9326578,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.121%20%E9%80%8F%E6%98%8E%E5%B7%AB%E5%A5%B3%20%5B60P1V-1.16GB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "122",
+      "name": "蠢沫沫 - NO.122 白睡衣 [29P-271MB]",
+      "releaseTag": "album-122",
+      "cover": "001.webp",
+      "imageCount": 29,
+      "totalBytes": 5994510,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.122%20%E7%99%BD%E7%9D%A1%E8%A1%A3%20%5B29P-271MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "123",
+      "name": "蠢沫沫 - NO.123 精灵村 第一村人 [40P-508MB]",
+      "releaseTag": "album-123",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 5769220,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.123%20%E7%B2%BE%E7%81%B5%E6%9D%91%20%E7%AC%AC%E4%B8%80%E6%9D%91%E4%BA%BA%20%5B40P-508MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "125",
+      "name": "蠢沫沫 - NO.125 精灵村 第三村人 [40P-380MB]",
+      "releaseTag": "album-125",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 6337976,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.125%20%E7%B2%BE%E7%81%B5%E6%9D%91%20%E7%AC%AC%E4%B8%89%E6%9D%91%E4%BA%BA%20%5B40P-380MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "126",
+      "name": "蠢沫沫 - NO.126 精灵村 第五村人 [40P-414MB]",
+      "releaseTag": "album-126",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 5541666,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.126%20%E7%B2%BE%E7%81%B5%E6%9D%91%20%E7%AC%AC%E4%BA%94%E6%9D%91%E4%BA%BA%20%5B40P-414MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "127",
+      "name": "蠢沫沫 - NO.127 &一笑芳香沁 双人狐 [50P-532MB]",
+      "releaseTag": "album-127",
+      "cover": "001.webp",
+      "imageCount": 50,
+      "totalBytes": 13846596,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.127%20%26%E4%B8%80%E7%AC%91%E8%8A%B3%E9%A6%99%E6%B2%81%20%E5%8F%8C%E4%BA%BA%E7%8B%90%20%5B50P-532MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "129",
+      "name": "蠢沫沫 - NO.129 古着 [28P-594MB]",
+      "releaseTag": "album-129",
+      "cover": "001.webp",
+      "imageCount": 28,
+      "totalBytes": 6246954,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.129%20%E5%8F%A4%E7%9D%80%20%5B28P-594MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "130",
+      "name": "蠢沫沫 - NO.130 蕾丝睡衣 [31P-620MB]",
+      "releaseTag": "album-130",
+      "cover": "001.webp",
+      "imageCount": 31,
+      "totalBytes": 7558852,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.130%20%E8%95%BE%E4%B8%9D%E7%9D%A1%E8%A1%A3%20%5B31P-620MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "131",
+      "name": "蠢沫沫 - NO.131 胶衣护士 白 [40P-444MB]",
+      "releaseTag": "album-131",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 6938520,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.131%20%E8%83%B6%E8%A1%A3%E6%8A%A4%E5%A3%AB%20%E7%99%BD%20%5B40P-444MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "132",
+      "name": "蠢沫沫 - NO.132 胶衣护士 黑 [40P-492MB]",
+      "releaseTag": "album-132",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 6580548,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.132%20%E8%83%B6%E8%A1%A3%E6%8A%A4%E5%A3%AB%20%E9%BB%91%20%5B40P-492MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "133",
+      "name": "蠢沫沫 - NO.133 胶衣护士 透 [40P-377MB]",
+      "releaseTag": "album-133",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 5293260,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.133%20%E8%83%B6%E8%A1%A3%E6%8A%A4%E5%A3%AB%20%E9%80%8F%20%5B40P-377MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "134",
+      "name": "蠢沫沫 - NO.134 叫兽的恶作剧 01 [111P-1.86GB]",
+      "releaseTag": "album-134",
+      "cover": "001.webp",
+      "imageCount": 111,
+      "totalBytes": 8580882,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.134%20%E5%8F%AB%E5%85%BD%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%2001%20%5B111P-1.86GB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "135",
+      "name": "蠢沫沫 - NO.135 叫兽的恶作剧 02 [137P-621MB]",
+      "releaseTag": "album-135",
+      "cover": "001.webp",
+      "imageCount": 137,
+      "totalBytes": 12973494,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.135%20%E5%8F%AB%E5%85%BD%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%2002%20%5B137P-621MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "136",
+      "name": "蠢沫沫 - NO.136 叫兽的恶作剧 03 [159P-1.67GB]",
+      "releaseTag": "album-136",
+      "cover": "001.webp",
+      "imageCount": 159,
+      "totalBytes": 16072776,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.136%20%E5%8F%AB%E5%85%BD%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%2003%20%5B159P-1.67GB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "137",
+      "name": "蠢沫沫 - NO.137 叫兽的恶作剧 04 [194P-2.51GB]",
+      "releaseTag": "album-137",
+      "cover": "001.webp",
+      "imageCount": 194,
+      "totalBytes": 23388766,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.137%20%E5%8F%AB%E5%85%BD%E7%9A%84%E6%81%B6%E4%BD%9C%E5%89%A7%2004%20%5B194P-2.51GB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "138",
+      "name": "蠢沫沫 - NO.138 白精灵-婚纱 [60P-674MB]",
+      "releaseTag": "album-138",
+      "cover": "001.webp",
+      "imageCount": 60,
+      "totalBytes": 14116540,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.138%20%E7%99%BD%E7%B2%BE%E7%81%B5-%E5%A9%9A%E7%BA%B1%20%5B60P-674MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "139",
+      "name": "蠢沫沫 - NO.139 白精灵 绅士 [35P-414MB]",
+      "releaseTag": "album-139",
+      "cover": "001.webp",
+      "imageCount": 35,
+      "totalBytes": 7574146,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.139%20%E7%99%BD%E7%B2%BE%E7%81%B5%20%E7%BB%85%E5%A3%AB%20%5B35P-414MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "140",
+      "name": "蠢沫沫 - NO.140 白精灵 原设 [52P-659MB]",
+      "releaseTag": "album-140",
+      "cover": "001.webp",
+      "imageCount": 52,
+      "totalBytes": 14342728,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.140%20%E7%99%BD%E7%B2%BE%E7%81%B5%20%E5%8E%9F%E8%AE%BE%20%5B52P-659MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "141",
+      "name": "蠢沫沫 - NO.141 黑兽 女王 [127P-613MB]",
+      "releaseTag": "album-141",
+      "cover": "001.webp",
+      "imageCount": 127,
+      "totalBytes": 31156236,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.141%20%E9%BB%91%E5%85%BD%20%E5%A5%B3%E7%8E%8B%20%5B127P-613MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "142",
+      "name": "蠢沫沫 - NO.142 吉他妹妹 [50P-629MB]",
+      "releaseTag": "album-142",
+      "cover": "001.webp",
+      "imageCount": 50,
+      "totalBytes": 15561596,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.142%20%E5%90%89%E4%BB%96%E5%A6%B9%E5%A6%B9%20%5B50P-629MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "143",
+      "name": "蠢沫沫 - NO.143 尖耳国度 粉精灵 [40P-502MB]",
+      "releaseTag": "album-143",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 7514050,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.143%20%E5%B0%96%E8%80%B3%E5%9B%BD%E5%BA%A6%20%E7%B2%89%E7%B2%BE%E7%81%B5%20%5B40P-502MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "144",
+      "name": "蠢沫沫 - NO.144 尖耳国度 花精灵 [40P-531MB]",
+      "releaseTag": "album-144",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 4639156,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.144%20%E5%B0%96%E8%80%B3%E5%9B%BD%E5%BA%A6%20%E8%8A%B1%E7%B2%BE%E7%81%B5%20%5B40P-531MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "145",
+      "name": "蠢沫沫 - NO.145 尖耳国度 绿精灵 [40P-547MB]",
+      "releaseTag": "album-145",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 4412064,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.145%20%E5%B0%96%E8%80%B3%E5%9B%BD%E5%BA%A6%20%E7%BB%BF%E7%B2%BE%E7%81%B5%20%5B40P-547MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "146",
+      "name": "蠢沫沫 - NO.146 尖耳国度 纱精灵 [40P-496MB]",
+      "releaseTag": "album-146",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 7729166,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.146%20%E5%B0%96%E8%80%B3%E5%9B%BD%E5%BA%A6%20%E7%BA%B1%E7%B2%BE%E7%81%B5%20%5B40P-496MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "147",
+      "name": "蠢沫沫 - NO.147 卯月桃子 [40P-462MB]",
+      "releaseTag": "album-147",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 7040258,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.147%20%E5%8D%AF%E6%9C%88%E6%A1%83%E5%AD%90%20%5B40P-462MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "148",
+      "name": "蠢沫沫 - NO.148 英仙座 [18P-179MB]",
+      "releaseTag": "album-148",
+      "cover": "001.webp",
+      "imageCount": 18,
+      "totalBytes": 1921054,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.148%20%E8%8B%B1%E4%BB%99%E5%BA%A7%20%5B18P-179MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "149",
+      "name": "蠢沫沫 - NO.149 童の假日 絮库夫 [40P-452MB]",
+      "releaseTag": "album-149",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 4661586,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.149%20%E7%AB%A5%E3%81%AE%E5%81%87%E6%97%A5%20%E7%B5%AE%E5%BA%93%E5%A4%AB%20%5B40P-452MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "150",
+      "name": "蠢沫沫 - NO.150 童の假日 士佐 [40P-417MB]",
+      "releaseTag": "album-150",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 4707376,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.150%20%E7%AB%A5%E3%81%AE%E5%81%87%E6%97%A5%20%E5%A3%AB%E4%BD%90%20%5B40P-417MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "151",
+      "name": "蠢沫沫 - NO.151 黑兽 [40P-620MB]",
+      "releaseTag": "album-151",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 18699682,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.151%20%E9%BB%91%E5%85%BD%20%5B40P-620MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "152",
+      "name": "蠢沫沫 - NO.152 可畏-巫女 [55P-787MB]",
+      "releaseTag": "album-152",
+      "cover": "001.webp",
+      "imageCount": 55,
+      "totalBytes": 8806288,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.152%20%E5%8F%AF%E7%95%8F-%E5%B7%AB%E5%A5%B3%20%5B55P-787MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "153",
+      "name": "蠢沫沫 - NO.153 可畏-婚纱 [57P-576MB]",
+      "releaseTag": "album-153",
+      "cover": "001.webp",
+      "imageCount": 57,
+      "totalBytes": 9739514,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.153%20%E5%8F%AF%E7%95%8F-%E5%A9%9A%E7%BA%B1%20%5B57P-576MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "154",
+      "name": "蠢沫沫 - NO.154 可畏-绅士版 [50P-622MB]",
+      "releaseTag": "album-154",
+      "cover": "001.webp",
+      "imageCount": 50,
+      "totalBytes": 15513666,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.154%20%E5%8F%AF%E7%95%8F-%E7%BB%85%E5%A3%AB%E7%89%88%20%5B50P-622MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "155",
+      "name": "蠢沫沫 - NO.155 仆-女仆 [66P-855MB]",
+      "releaseTag": "album-155",
+      "cover": "001.webp",
+      "imageCount": 66,
+      "totalBytes": 12137244,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.155%20%E4%BB%86-%E5%A5%B3%E4%BB%86%20%5B66P-855MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "156",
+      "name": "蠢沫沫 - NO.156 安琪拉 [16P-155MB]",
+      "releaseTag": "album-156",
+      "cover": "001.webp",
+      "imageCount": 16,
+      "totalBytes": 4545130,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.156%20%E5%AE%89%E7%90%AA%E6%8B%89%20%5B16P-155MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "158",
+      "name": "蠢沫沫 - NO.158 放学后 [130P-1.28GB]",
+      "releaseTag": "album-158",
+      "cover": "001.webp",
+      "imageCount": 130,
+      "totalBytes": 16150288,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.158%20%E6%94%BE%E5%AD%A6%E5%90%8E%20%5B130P-1.28GB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "160",
+      "name": "蠢沫沫 - NO.160 爱宕 犬泳装 [37P-524MB]",
+      "releaseTag": "album-160",
+      "cover": "001.webp",
+      "imageCount": 37,
+      "totalBytes": 3622994,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.160%20%E7%88%B1%E5%AE%95%20%E7%8A%AC%E6%B3%B3%E8%A3%85%20%5B37P-524MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "161",
+      "name": "蠢沫沫 - NO.161 高雄 獒泳装 [40P-754MB]",
+      "releaseTag": "album-161",
+      "cover": "001.webp",
+      "imageCount": 40,
+      "totalBytes": 8983972,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.161%20%E9%AB%98%E9%9B%84%20%E7%8D%92%E6%B3%B3%E8%A3%85%20%5B40P-754MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "162",
+      "name": "蠢沫沫 - NO.162 2B 白婚纱 [59P-536MB]",
+      "releaseTag": "album-162",
+      "cover": "001.webp",
+      "imageCount": 59,
+      "totalBytes": 6836134,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.162%202B%20%E7%99%BD%E5%A9%9A%E7%BA%B1%20%5B59P-536MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "164",
+      "name": "蠢沫沫 - NO.164 汉服 [9P-110MB]",
+      "releaseTag": "album-164",
+      "cover": "001.webp",
+      "imageCount": 9,
+      "totalBytes": 2766584,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.164%20%E6%B1%89%E6%9C%8D%20%5B9P-110MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "166",
+      "name": "蠢沫沫 - NO.166 2B 冰雪 [35P-302MB]",
+      "releaseTag": "album-166",
+      "cover": "001.webp",
+      "imageCount": 35,
+      "totalBytes": 4958610,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.166%202B%20%E5%86%B0%E9%9B%AA%20%5B35P-302MB%5D",
+        "license": "授权见 README",
+        "author": "不署名",
+        "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+      }
+    },
+    {
+      "id": "169",
+      "name": "蠢沫沫 - NO.169 生日福利 [25P-315MB]",
+      "releaseTag": "album-169",
+      "cover": "001.webp",
+      "imageCount": 25,
+      "totalBytes": 13318044,
+      "tags": [],
+      "provenance": {
+        "redistributable": true,
+        "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20-%20NO.169%20%E7%94%9F%E6%97%A5%E7%A6%8F%E5%88%A9%20%5B25P-315MB%5D",
         "license": "授权见 README",
         "author": "不署名",
         "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
