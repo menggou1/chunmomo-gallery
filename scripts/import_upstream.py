@@ -5,6 +5,7 @@ import threading
 import time
 import requests
 from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime
 from pathlib import Path
 from urllib.parse import quote
 
@@ -40,13 +41,14 @@ def download(item, path):
 
 
 class BatchGitHub(GitHub):
-    def __init__(self, remove_stalled=False, verify_downloads=False):
+    def __init__(self, remove_stalled=False, verify_downloads=False, checkpoint=None):
         super().__init__('menggou1/chunmomo-gallery')
         self.cached = {}
         self.remove_stalled = remove_stalled
         self.verify_downloads = verify_downloads
         self.next_request_at = 0
         self.budget_lock = threading.Lock()
+        self.checkpoint = checkpoint
 
     def wait_budget(self):
         while self.next_request_at > time.time():
@@ -64,6 +66,8 @@ class BatchGitHub(GitHub):
         with self.budget_lock:
             if resume > self.next_request_at + 1:
                 self.next_request_at = resume
+                if self.checkpoint:
+                    write(self.checkpoint, {'resumeEpoch': resume})
                 print({'rateLimited': True, 'resumeEpoch': resume}, flush=True)
         return True
 
@@ -156,7 +160,16 @@ def main():
         return
     if args.remove_stalled_uploads and args.confirm != 'menggou1/chunmomo-gallery':
         raise SystemExit('Stalled-upload cleanup requires confirmation of the exact repository')
-    client = BatchGitHub(args.remove_stalled_uploads, args.verify_downloads)
+    rate_path = Path('.gallery/checkpoints/rate.json')
+    client = BatchGitHub(args.remove_stalled_uploads, args.verify_downloads, rate_path)
+    if rate_path.exists():
+        client.next_request_at = float(read(rate_path)['resumeEpoch'])
+    checkpoint_path = Path('resources/import-checkpoint.json')
+    if checkpoint_path.exists():
+        resume = read(checkpoint_path).get('resumeNotBeforeUTC')
+        if resume:
+            client.next_request_at = max(client.next_request_at,
+                datetime.fromisoformat(resume.replace('Z', '+00:00')).timestamp())
     results = {}
     catalog_lock = threading.Lock()
     validate_tree('public/data')
@@ -185,6 +198,7 @@ def main():
             image['order'] = order
         release = client.release(scanned['releaseTag'], f"{scanned['id']} {scanned['name']}", 'dev',
                                  '来源上游仓库：' + provenance['source'] + '\n授权见 README：' + provenance['evidence'])
+        client.assets(release)
         uploaded = 0
         # A worker only handles a unique immutable attachment. No shared file handles.
         with ThreadPoolExecutor(max_workers=3) as pool:

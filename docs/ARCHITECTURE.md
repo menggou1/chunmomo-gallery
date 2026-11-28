@@ -4,7 +4,8 @@
 浏览器请求路径：`albums.json → albums/{id}.json → GitHub Release 独立附件`。
 首页不请求 manifest 或详情索引。相册卡片首批 24 本，滚动按批追加；详情只构造当前相册的图片节点，
 不额外显示分页按钮；
-IntersectionObserver 在视口附近 240px 内才赋予图片地址，同时使用原生 lazy loading 和 async decoding。
+IntersectionObserver 在视口附近 240px 内才赋予图片地址并立即开始加载，使用 async decoding。
+视口外不赋予 src；进入观察范围后不再叠加第二次浏览器懒加载调度。
 大图预览只加载当前图片，不预取整本相册。
 
 模块边界：

@@ -1,11 +1,13 @@
 export type Theme = 'light' | 'dark';
 interface HistoryEntry { id: string; visitedAt: string }
 const key = 'chunmomo:v1:';
+const dataset = import.meta.env.MODE === 'integration' ? 'integration:' : 'production:';
+function storageKey(name: string) { return key + (name === 'theme' ? '' : dataset) + name; }
 function read<T>(name: string, fallback: T): T {
-  try { return JSON.parse(localStorage.getItem(key + name) ?? 'null') ?? fallback; } catch { return fallback; }
+  try { return JSON.parse(localStorage.getItem(storageKey(name)) ?? 'null') ?? fallback; } catch { return fallback; }
 }
 function write(name: string, value: unknown) {
-  try { localStorage.setItem(key + name, JSON.stringify(value)); } catch { /* Browsing works with storage disabled. */ }
+  try { localStorage.setItem(storageKey(name), JSON.stringify(value)); } catch { /* Browsing works with storage disabled. */ }
 }
 export function favorites(): string[] {
   const value = read<unknown>('favorites', []);

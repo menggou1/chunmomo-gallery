@@ -1,10 +1,15 @@
 /** DOM-only construction keeps index names and provenance out of HTML injection sinks. */
 const waiting = new Set<HTMLElement>();
+const loadStarts = new WeakMap<HTMLImageElement, () => void>();
 const observer = new IntersectionObserver(entries => {
   for (const entry of entries) {
     if (!entry.isIntersecting) continue;
     const image = entry.target.querySelector('img')!;
-    if (image.dataset.src) { image.src = image.dataset.src; delete image.dataset.src; }
+    if (image.dataset.src) {
+      image.loading = 'eager';
+      loadStarts.get(image)?.();
+      image.src = image.dataset.src; delete image.dataset.src;
+    }
     observer.unobserve(entry.target); waiting.delete(entry.target as HTMLElement);
   }
 }, { rootMargin: '240px' });
@@ -35,24 +40,33 @@ export function imageFrame(url: string, alt: string, width?: number, height?: nu
   let attempt = 0;
   function load() {
     const generation = ++attempt;
+    let timer: ReturnType<typeof setTimeout> | undefined;
     frame.classList.add('loading'); frame.classList.remove('failed');
     status.textContent = '加载中'; retry.hidden = true;
     image.onload = async () => {
+      clearTimeout(timer);
       try {
         await image.decode();
         if (generation !== attempt) return;
-        frame.classList.remove('loading'); status.textContent = '';
+        frame.classList.remove('loading', 'failed'); status.textContent = ''; retry.hidden = true;
       } catch { fail(); }
     };
     function fail() {
       if (generation !== attempt) return;
+      clearTimeout(timer);
       frame.classList.remove('loading'); frame.classList.add('failed');
       status.textContent = '图片未能加载'; retry.hidden = false;
     }
     image.onerror = fail;
+    const start = () => { timer = setTimeout(fail, 30000); };
+    loadStarts.set(image, start);
     if (!eager && attempt === 1) {
       image.dataset.src = url; waiting.add(frame); observer.observe(frame);
-    } else image.src = attempt === 1 ? url : `${url}?retry=${Date.now()}`;
+    } else {
+      image.loading = 'eager';
+      start();
+      image.src = attempt === 1 ? url : `${url}?retry=${Date.now()}`;
+    }
   }
   frame.append(image, status, retry); load();
   return frame;

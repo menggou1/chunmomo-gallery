@@ -48,7 +48,6 @@ test('album loads on demand, paginates, previews and records history', async ({ 
   await page.goto('./#album/900001');
   await expect(page.locator('.photo')).toHaveCount(catalog.albums[0].imageCount);
   await expect(page.locator('.photo img').first()).toHaveJSProperty('naturalWidth', 900);
-  await expect(page.locator('.photo img').first()).toHaveAttribute('loading', 'lazy');
   await page.getByRole('button', { name: '预览 001.jpg', exact: true }).click();
   const dialog = page.getByRole('dialog');
   await expect(dialog).toBeVisible();
@@ -131,4 +130,20 @@ test('offscreen images are deferred until scrolling', async ({ page }) => {
   expect(requested.has(assetUrl(catalog.repository, 'album-900001', '012.jpg'))).toBe(false);
   await last.scrollIntoViewIfNeeded();
   await expect(last).toHaveJSProperty('naturalWidth', 1200);
+});
+
+test('stalled image requests show retry and recover', async ({ page }) => {
+  await page.clock.install();
+  await page.route('**/releases/download/album-900001/001.jpg*', async route => {
+    if (!new URL(route.request().url()).searchParams.has('retry')) return;
+    await route.fulfill({ body: readFileSync('.test-data/albums/001 光的练习/source-001.jpg'), contentType: 'image/jpeg' });
+  });
+  await page.goto('./#album/900001');
+  const frame = page.locator('.photo .image-frame').first();
+  await expect(frame.locator('img')).toHaveAttribute('src');
+  await page.clock.fastForward(31000);
+  await expect(frame.getByRole('button', { name: '重试图片' })).toBeVisible();
+  await frame.getByRole('button', { name: '重试图片' }).click();
+  await expect(frame.locator('img')).toHaveJSProperty('naturalWidth', 900);
+  await expect(frame).not.toHaveClass(/failed|loading/);
 });

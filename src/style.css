@@ -210,7 +210,7 @@ select {
 }
 .loading img,
 .failed img {
-  visibility: hidden;
+  opacity: 0;
 }
 .image-status {
   position: absolute;
@@ -374,6 +374,17 @@ select {
 }
 .lightbox-controls {
   justify-content: center;
+}
+.lightbox-top {
+  justify-content: flex-end;
+}
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 .lightbox-stage {
   height: calc(100% - 100px);

@@ -146,7 +146,7 @@ function preview(album: Album, start: number, opener: HTMLElement) {
   let index = start;
   const dialog = element('dialog', 'lightbox'); dialog.setAttribute('aria-label', '大图预览');
   const top = element('div', 'lightbox-top');
-  const counter = element('span'); counter.setAttribute('aria-live', 'polite');
+  const counter = element('span', 'visually-hidden'); counter.setAttribute('aria-live', 'polite');
   const close = button('关闭', () => dialog.close()); top.append(counter, close);
   const stage = element('div', 'lightbox-stage');
   const controls = element('div', 'lightbox-controls');
