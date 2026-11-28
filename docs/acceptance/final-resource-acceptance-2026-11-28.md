@@ -42,7 +42,7 @@
 - [最终检查点](../../resources/import-checkpoint.json)
 - [完整上游清单](../../resources/upstream-inventory.json)
 
-## 回归结果
+## 本地回归结果
 
 现有界面、架构和功能保持不变；补充正式浏览器用例对首页总数及详情编号、名称、图片数的断言。
 
@@ -64,3 +64,25 @@
 dev、main 的远程门禁须分别检查对应提交的 CI 和 Pages 作业，随后对线上所有索引及构建文件逐字节比较，
 并在真实 Pages 地址执行正式浏览器用例。对应运行链接与最终提交由交付结果列出。
 移动模拟及 WebKit 测试不等于真机或真实 Safari 测试；此次没有声称完成真机验收。
+
+## 线上验收阻断
+
+dev 资源同步提交 `dc87e330dd4f5ea3a7f1ddb8d80aacae474a101c` 的
+[Gallery CI 与 Pages 部署](https://github.com/menggou1/chunmomo-gallery/actions/runs/46146040112)均成功。
+但逐文件比较线上完整构建时，连接
+`https://menggou1.github.io/chunmomo-gallery/data/albums/063.json`
+发生 `requests.exceptions.ConnectTimeout`（连接超时阈值 15 秒）。
+该步骤未生成全量成功报告，不能认定线上全部索引与已测试构建一致。
+这次失败没有证明文件内容错误，亦不能当作一致性验证通过。
+
+实际 Pages 地址的正式浏览器回归共 8 项：7 项通过、1 项失败，0 跳过或 flaky。
+Chromium、Firefox、移动 Chromium 的全部用例以及 WebKit 交互用例通过；
+WebKit 首页用例中 `album-002/001.webp` 封面在一次重试后，仍未在 90 秒等待内达到图片解码就绪状态。
+Trace 记录原请求与重试请求均收到 GitHub 302 跳转；当前证据不能确定最终图片未就绪的根因。
+保留原有超时和成功判定条件，没有重跑以覆盖该失败。
+失败截图与 trace 保留在 `test-results/production/runs/production-production-cont-19871-d-compact-required-controls-webkit/`。
+
+因此停止 main 合并，main 保持 `dcae76b38e8b8af3ea006c36739bc16636943bf4`。
+未触发新的 main CI 或 main Pages 部署。资源 Release 与已完整验证的正式索引保留，未重传附件。
+后续须重新通过线上全量文件比较及浏览器验收，再继续 main 合并和部署验收；没有降低校验标准。
+失败及已通过的线上测试结果见 [部署验收记录](final-deployment-verification.json)。

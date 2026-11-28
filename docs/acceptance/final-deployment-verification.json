@@ -1,0 +1,61 @@
+{
+  "recordedAt": "2026-11-28T12:47:37+00:00",
+  "testedCommit": "dc87e330dd4f5ea3a7f1ddb8d80aacae474a101c",
+  "devCI": {
+    "id": 46146040112,
+    "name": "Gallery CI",
+    "head_branch": "dev",
+    "head_sha": "dc87e330dd4f5ea3a7f1ddb8d80aacae474a101c",
+    "event": "push",
+    "status": "completed",
+    "conclusion": "success",
+    "html_url": "https://github.com/menggou1/chunmomo-gallery/actions/runs/46146040112",
+    "jobs": [
+      {
+        "name": "Validate and test",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/menggou1/chunmomo-gallery/actions/runs/46146040112/job/140982216121"
+      },
+      {
+        "name": "Deploy verified Pages",
+        "status": "completed",
+        "conclusion": "success",
+        "html_url": "https://github.com/menggou1/chunmomo-gallery/actions/runs/46146040112/job/140982669449"
+      }
+    ]
+  },
+  "fullDeployedBuildComparison": {
+    "passed": false,
+    "expectedFiles": 232,
+    "error": "requests.exceptions.ConnectTimeout",
+    "connectTimeoutSeconds": 15,
+    "url": "https://menggou1.github.io/chunmomo-gallery/data/albums/063.json",
+    "contentMismatchObserved": false,
+    "allFileBytesVerified": false
+  },
+  "mainMerge": "stopped after deployment verification failure",
+  "mainSHA": "dcae76b38e8b8af3ea006c36739bc16636943bf4",
+  "mainCIForFinalImport": "not triggered; main unchanged",
+  "mainDeploymentForFinalImport": "not triggered; main unchanged",
+  "liveBrowser": {
+    "url": "https://menggou1.github.io/chunmomo-gallery/",
+    "stats": {
+      "startTime": "2026-11-28T12:45:41.088Z",
+      "duration": 138580.962,
+      "expected": 7,
+      "skipped": 0,
+      "unexpected": 1,
+      "flaky": 0
+    },
+    "passed": false,
+    "failedProject": "webkit",
+    "failedTest": "production contains only real albums and compact required controls",
+    "image": "album-002/001.webp",
+    "timeoutMilliseconds": 90000,
+    "retries": 1,
+    "observed": "Image decode readiness predicate remained false after one retry; trace records GitHub 302 redirects; final failure cause not established.",
+    "screenshot": "test-results/production/runs/production-production-cont-19871-d-compact-required-controls-webkit/test-failed-1.png",
+    "trace": "test-results/production/runs/production-production-cont-19871-d-compact-required-controls-webkit/trace.zip"
+  }
+}
