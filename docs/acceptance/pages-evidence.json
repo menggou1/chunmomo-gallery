@@ -1,0 +1,36 @@
+{
+  "url": "https://menggou1.github.io/chunmomo-gallery/",
+  "deployedSourceSha": "8a4c327dc553d19d2313ed9ad221cfcdd6ab270f",
+  "httpStatuses": {
+    "index.html": 200,
+    "data/manifest.json": 200,
+    "data/albums.json": 200,
+    "data/albums/001.json": 200,
+    "data/albums/002.json": 200,
+    "assets/index-CLDNDxEm.js": 200,
+    "assets/index-DqJ1v03C.css": 200
+  },
+  "matchesLocalBuild": {
+    "index.html": true,
+    "data/manifest.json": true,
+    "data/albums.json": true,
+    "data/albums/001.json": true,
+    "data/albums/002.json": true,
+    "assets/index-CLDNDxEm.js": true,
+    "assets/index-DqJ1v03C.css": true
+  },
+  "browserStats": {
+    "startTime": "2026-11-28T07:57:11.923Z",
+    "duration": 47377.143000000004,
+    "expected": 24,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "projects": [
+    "chromium",
+    "firefox",
+    "webkit",
+    "mobile"
+  ]
+}

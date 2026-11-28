@@ -74,5 +74,21 @@
     "bytes": 2284693,
     "uniqueImages": 30,
     "verified": true
-  }
+  },
+  "byte-idempotent": {
+    "albums": 2,
+    "images": 30,
+    "duplicates": [],
+    "sharedHashes": [],
+    "removedFromIndex": [],
+    "uploaded": 0,
+    "existing": 30,
+    "index": {
+      "albums": 2,
+      "images": 30,
+      "bytes": 2284693,
+      "uniqueImages": 30
+    }
+  },
+  "indexHasNoDiffAfterRepeat": true
 }
