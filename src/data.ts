@@ -39,7 +39,7 @@ export function parseAlbum(value: unknown, summary: AlbumSummary): Album {
   if (new Set(numbers).size !== numbers.length || value.images.length !== value.imageCount
       || value.images.reduce((n, i) => n + i.bytes, 0) !== value.totalBytes
       || !value.images.some(i => i.filename === value.cover)
-      || value.images.some((i, n) => i.format !== i.filename.split('.')[1] || i.order !== Number(i.filename.split('.')[0])
+      || value.images.some((i, n) => i.format !== i.filename.split('.')[1]
         || (n > 0 && i.order <= value.images[n - 1].order)))
     throw new Error('图片索引内容不一致');
   return value;

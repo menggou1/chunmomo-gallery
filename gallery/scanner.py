@@ -18,7 +18,7 @@ def sha256(path):
     return digest.hexdigest()
 
 
-def scan(directory, state_dir, persist=True):
+def scan(directory, state_dir, persist=True, keep_duplicates=False):
     directory, state_dir = Path(directory), Path(state_dir)
     match = re.fullmatch(r"(\d{1,})[\s._-]+(.+)", directory.name)
     if not match:
@@ -39,14 +39,18 @@ def scan(directory, state_dir, persist=True):
         if fmt not in FORMATS:
             raise ValueError(f"Unsupported actual image format: {file.name}")
         digest = sha256(file)
+        identity = digest
         if digest in seen:
             duplicates.append({"path": file.name, "duplicateOf": seen[digest]})
-            continue
-        seen[digest] = file.name
-        if digest not in state["numbers"]:
-            state["numbers"][digest] = f"{state['next']:03d}.{FORMATS[fmt]}"
+            if not keep_duplicates:
+                continue
+            identity = f"{digest}@{file.name}"
+        else:
+            seen[digest] = file.name
+        if identity not in state["numbers"]:
+            state["numbers"][identity] = f"{state['next']:03d}.{FORMATS[fmt]}"
             state["next"] += 1
-        filename = state["numbers"][digest]
+        filename = state["numbers"][identity]
         images.append({"filename": filename, "order": int(filename.split('.')[0]), "width": width,
                        "height": height, "bytes": file.stat().st_size, "sha256": digest,
                        "format": FORMATS[fmt], "_path": str(file.resolve())})

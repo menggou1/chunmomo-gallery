@@ -32,7 +32,7 @@ jobs:
           cache: pip
       - run: npm ci
       - run: python -m pip install -r requirements-dev.txt
-      - run: python -m ruff check gallery scripts tests/test_gallery.py
+      - run: python -m ruff check gallery scripts tests
       - run: python scripts/check_git.py
       - run: npm run lint
       - run: npm run typecheck
@@ -44,8 +44,14 @@ jobs:
           python -m scripts.generate_schemas
           git diff --exit-code -- schemas
       - run: npm run build
+      - run: npm run build:test
+      - run: python -m scripts.make_demo --count 15
       - run: npx playwright install --with-deps chromium firefox webkit
       - run: npm run test:browser
+      - name: Test production index and layout
+        run: npm run test:browser
+        env:
+          GALLERY_PRODUCTION: '1'
       - uses: actions/upload-artifact@v4
         if: always()
         with:

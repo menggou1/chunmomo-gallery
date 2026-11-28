@@ -76,5 +76,23 @@ GitHub Actions 可用作业级 `github.token`，避免持久化个人令牌。
 
 合成样例通过 `python -m scripts.make_demo --count 15` 生成，30 个不同 SHA 的原创几何图片，
 声明 CC0-1.0；图片二进制留在本地和两个 Pre-release，Git 只记录索引与生成代码。
-当前 001/002 是合成测试相册，不声称对应上游同号作品。后续引入上游同号相册前必须先制定
-样例退役/编号迁移方案，不能把新作品上传覆盖样例附件。
+测试相册和登记册位于 tests/fixtures，Release 为 album-900001/900002；只进入 integration 构建。
+001/002 现在用于上游原编号相册，旧测试附件已整体迁移，未覆盖图片或改动旧 Git 标签。
+
+上游来源及授权见 README。批量导入使用固定提交与原 Markdown 图片顺序：
+
+```powershell
+python -m scripts.audit_upstream
+python -m scripts.import_upstream --authorization resources/authorizations/upstream-2026-11-28.json --dry-run
+python -m scripts.import_upstream --authorization resources/authorizations/upstream-2026-11-28.json
+python -m scripts.verify_release_index
+```
+
+原始源文件按 Git blob SHA 验证；附件按服务器 SHA-256、大小和 uploaded 状态验证。
+缺少服务器摘要时自动下载核对，`--verify-downloads` 可要求全部下载复验。
+重复内容保留原图片位置；已有附件编号不变，显示顺序通过 order 独立保存。
+GitHub 限流时按服务端 reset/Retry-After 等待，不切换凭据。续传先查询并跳过已校验附件。
+检查点为 resources/import-checkpoint.json；缓存图片及运行检查点在被忽略的 .gallery 目录。
+已完整校验的相册才进入 public/data，部分上传的相册保留在检查点和远程 Release 中。
+异常中断可能留下 GitHub starter 状态的不可用附件记录；默认不删除，恢复时可显式使用
+`--remove-stalled-uploads --confirm menggou1/chunmomo-gallery` 清理该状态记录后重试，绝不删除 uploaded 附件。

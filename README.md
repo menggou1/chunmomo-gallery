@@ -8,7 +8,7 @@
 
 ## 浏览与开发
 
-- [在线图库](https://menggou1.github.io/chunmomo-gallery/)：当前为经 CI 验证的 dev 预览，展示两本原创合成作品，不是程序正式发行版。
+- [在线图库](https://menggou1.github.io/chunmomo-gallery/)：经 CI 验证的 dev 预览，展示已上传并校验的上游相册，不是程序正式发行版。
 - 支持相册搜索、排序与分类、按需加载、图片预览和键盘切换、移动端、失败重试、深浅主题、本地收藏与浏览记录。
 - 图片资源 Release 使用 Pre-release；程序正式版本使用普通 Release，当前尚未发布程序正式版本。
 - 首页只加载相册总索引，详情图片索引按需获取；运行时不查询 GitHub API，不包含写入 Token。
@@ -28,14 +28,25 @@ npm run dev
 - [资源管理 CLI 手册](docs/RESOURCES.md)
 - [开发、分支与 CI 指南](CONTRIBUTING.md)
 - [实施计划](docs/PLAN.md)
-- [实际验收及限制](docs/acceptance/2026-11-28.md)
-- [保留的原技术验证页面](https://menggou1.github.io/chunmomo-gallery/legacy/image-smoke.html)
+- [专题整改验收](docs/acceptance/tool-remediation-2026-11-28.md)
+- [历史技术验证](docs/acceptance/2026-11-28.md)
 
 资源管理默认只增不覆盖：上传和逐附件下载 SHA 校验全部成功后才更新索引。
-第三方资源必须有明确合法再分发授权；本次没有抓取或上传上游图片。
-旧验证页的“多图”按钮仍是同一图片重复展示，仅供历史对照；当前 CI 使用两个 Release 中六个不同图片附件并发解码，不能用旧页面结果替代独立资源验收。
+授权见下方记录，来源上游仓库。正式索引不包含合成测试相册。
+合成图片与测试索引位于独立的 integration 构建，测试 Release 为 `album-900001/900002`。
+
+```powershell
+npm run build:test
+npm run test:browser
+```
 
 ## 资源来源
+
+### 资源发布授权记录
+
+来源：[上游仓库](https://github.com/yanxiangrong/chunmomo)，提交 `a0b06351b2d871ec0e50cfcac251af224487b8f1`。
+
+授权：相册图片可公开再分发，按授权条件不署名。
 
 本项目涉及的图片资源整理自互联网公开可获取的图片，包括但不限于以下上游仓库：
 

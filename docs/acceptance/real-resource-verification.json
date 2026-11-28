@@ -1,0 +1,15 @@
+{
+  "status": "import in progress",
+  "expectedAlbums": 227,
+  "expectedImages": 11546,
+  "indexed": {
+    "schemaVersion": 1,
+    "repository": "menggou1/chunmomo-gallery",
+    "updatedAt": "2026-11-28T08:40:25Z",
+    "albumCount": 58,
+    "imageCount": 2327,
+    "totalBytes": 417934950,
+    "uniqueImageCount": 2285
+  },
+  "verification": "Each indexed attachment was verified during upload; final remote reconciliation is pending."
+}

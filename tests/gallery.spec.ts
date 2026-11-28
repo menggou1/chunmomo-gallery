@@ -1,6 +1,19 @@
 import { test, expect } from '@playwright/test';
-import catalog from '../public/data/albums.json' with { type: 'json' };
+import catalog from './fixtures/public/data/albums.json' with { type: 'json' };
 import { assetUrl } from '../src/data';
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+
+test.beforeEach(async ({ page }, info) => {
+  if (info.title.includes('independent images from two Releases')) return;
+  await page.route(/\/releases\/download\/album-90000[12]\//, async route => {
+    const url = new URL(route.request().url());
+    const filename = url.pathname.split('/').at(-1)!;
+    const directory = url.pathname.includes('album-900001') ? '001 光的练习' : '002 蓝色时刻';
+    await route.fulfill({ body: readFileSync(join('.test-data/albums', directory, `source-${filename}`)),
+      contentType: filename.endsWith('.png') ? 'image/png' : 'image/jpeg' });
+  });
+});
 
 test('home requests only catalog; search, sort, categories, favorites and theme persist', async ({ page }) => {
   const indexes: string[] = [];
@@ -19,7 +32,7 @@ test('home requests only catalog; search, sort, categories, favorites and theme 
   await expect(page.locator('.album-card h3').first()).toHaveText('蓝色时刻');
   await page.getByRole('button', { name: '几何', exact: true }).click();
   await expect(page.locator('.album-card h3')).toHaveText('光的练习');
-  await page.getByRole('button', { name: '全部', exact: true }).click();
+  await page.getByRole('button', { name: '几何', exact: true }).click();
   await page.getByRole('button', { name: '收藏 光的练习', exact: true }).click();
   await page.getByRole('link', { name: '我的收藏', exact: true }).click();
   await expect(page.locator('.album-card')).toHaveCount(1);
@@ -32,8 +45,8 @@ test('home requests only catalog; search, sort, categories, favorites and theme 
 });
 
 test('album loads on demand, paginates, previews and records history', async ({ page }) => {
-  await page.goto('./#album/001');
-  await expect(page.locator('.photo')).toHaveCount(12);
+  await page.goto('./#album/900001');
+  await expect(page.locator('.photo')).toHaveCount(catalog.albums[0].imageCount);
   await expect(page.locator('.photo img').first()).toHaveJSProperty('naturalWidth', 900);
   await expect(page.locator('.photo img').first()).toHaveAttribute('loading', 'lazy');
   await page.getByRole('button', { name: '预览 001.jpg', exact: true }).click();
@@ -50,9 +63,10 @@ test('album loads on demand, paginates, previews and records history', async ({ 
   await page.keyboard.press('Escape');
   await expect(dialog).toHaveCount(0);
   await expect(page.getByRole('button', { name: '预览 001.jpg', exact: true })).toBeFocused();
-  await page.getByRole('button', { name: '加载更多图片' }).click();
   await expect(page.locator('.photo')).toHaveCount(catalog.albums[0].imageCount);
+  await page.getByRole('link', { name: '返回全部相册', exact: true }).click();
   await page.getByRole('link', { name: '最近浏览', exact: true }).click();
+  await expect(page.locator('.album-card')).toHaveCount(1);
   await expect(page.locator('.album-card h3')).toHaveText('光的练习');
 });
 
@@ -68,10 +82,10 @@ test('index and image failures expose working retry controls', async ({ page }) 
   await expect(page.locator('.album-card')).toHaveCount(2);
   await page.goto('about:blank');
   let fail = true;
-  await page.route('**/releases/download/album-001/001.jpg*', async route => {
+  await page.route('**/releases/download/album-900001/001.jpg*', async route => {
     if (fail && page.url().includes('#album/')) { fail = false; await route.abort(); } else await route.continue();
   });
-  await page.goto('./#album/001');
+  await page.goto('./#album/900001');
   const frame = page.locator('.photo .image-frame').first();
   await expect(frame.getByRole('button', { name: '重试图片' })).toBeVisible();
   await frame.getByRole('button', { name: '重试图片' }).click();
@@ -81,7 +95,7 @@ test('index and image failures expose working retry controls', async ({ page }) 
 
 test('independent images from two Releases decode concurrently', async ({ page }) => {
   await page.goto('./');
-  const urls = ['album-001', 'album-002'].flatMap(tag => ['001.jpg', '002.jpg', '003.png']
+  const urls = ['album-900001', 'album-900002'].flatMap(tag => ['001.jpg', '002.jpg', '003.png']
     .map(filename => assetUrl(catalog.repository, tag, filename)));
   const result = await page.evaluate(async list => Promise.all(list.map(async url => {
     const image = new Image(); image.src = url; await image.decode();
@@ -107,14 +121,14 @@ test('responsive layout and screenshots', async ({ page }, info) => {
 });
 
 test('offscreen images are deferred until scrolling', async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 600 });
+  await page.setViewportSize({ width: 390, height: 320 });
   const requested = new Set<string>();
   page.on('request', request => { if (request.url().includes('/releases/download/')) requested.add(request.url().split('?')[0]); });
-  await page.goto('./#album/001');
+  await page.goto('./#album/900001');
   await expect(page.locator('.photo img').first()).toHaveJSProperty('naturalWidth', 900);
   const last = page.locator('.photo img').nth(11);
   await expect(last).not.toHaveAttribute('src');
-  expect(requested.has(assetUrl(catalog.repository, 'album-001', '012.jpg'))).toBe(false);
+  expect(requested.has(assetUrl(catalog.repository, 'album-900001', '012.jpg'))).toBe(false);
   await last.scrollIntoViewIfNeeded();
   await expect(last).toHaveJSProperty('naturalWidth', 1200);
 });

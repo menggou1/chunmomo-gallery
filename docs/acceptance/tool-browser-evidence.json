@@ -1,0 +1,31 @@
+{
+  "local": {
+    "integration": {
+      "startTime": "2026-11-28T08:39:14.286Z",
+      "duration": 33364.721999999994,
+      "expected": 24,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "production": {
+      "startTime": "2026-11-28T08:45:37.692Z",
+      "duration": 89944.51699999999,
+      "expected": 8,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "pythonTests": 18,
+  "typescriptTests": 4,
+  "source": "local production and isolated integration builds",
+  "screenshots": [
+    "production-chromium-home.png",
+    "production-mobile-home.png",
+    "production-chromium-album.png",
+    "production-mobile-album.png",
+    "production-chromium-preview.png",
+    "production-mobile-preview.png"
+  ]
+}

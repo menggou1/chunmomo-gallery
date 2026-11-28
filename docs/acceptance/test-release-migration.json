@@ -1,0 +1,16 @@
+[
+  {
+    "oldTag": "album-001",
+    "testTag": "album-900001",
+    "releaseId": 461387103,
+    "assetCount": 15,
+    "verified": true
+  },
+  {
+    "oldTag": "album-002",
+    "testTag": "album-900002",
+    "releaseId": 461387530,
+    "assetCount": 15,
+    "verified": true
+  }
+]

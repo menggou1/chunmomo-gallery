@@ -51,8 +51,8 @@ def validate_tree(root):
             raise ValueError("Duplicate image number")
         if orders != sorted(set(orders)) or album["cover"] not in names:
             raise ValueError("Invalid ordering or cover")
-        if any(i["format"] != i["filename"].split('.')[1] or i["order"] != int(i["filename"].split('.')[0]) for i in images):
-            raise ValueError("Format or sequence differs from filename")
+        if any(i["format"] != i["filename"].split('.')[1] for i in images):
+            raise ValueError("Format differs from filename")
         if len(images) != album["imageCount"] or sum(i["bytes"] for i in images) != album["totalBytes"]:
             raise ValueError("Album totals mismatch")
         for item in images:

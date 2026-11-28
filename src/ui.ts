@@ -25,7 +25,10 @@ export function imageFrame(url: string, alt: string, width?: number, height?: nu
   const frame = element('div', 'image-frame loading');
   const image = new Image();
   image.alt = alt; image.loading = eager ? 'eager' : 'lazy'; image.decoding = 'async';
-  if (width && height) { image.width = width; image.height = height; }
+  if (width && height) {
+    image.width = width; image.height = height;
+    frame.style.aspectRatio = `${width} / ${height}`;
+  }
   const status = element('span', 'image-status', '加载中'); status.setAttribute('role', 'status');
   const retry = button('重试图片', () => { load(); }, 'image-retry'); retry.hidden = true;
   retry.onclick = event => { event.preventDefault(); event.stopPropagation(); load(); };

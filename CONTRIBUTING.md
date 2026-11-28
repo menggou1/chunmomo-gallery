@@ -27,14 +27,18 @@ python -m unittest discover -s tests -v
 npm test
 python -m gallery validate public/data
 npm run build
+npm run build:test
+python -m scripts.make_demo --count 15
 npx playwright install chromium firefox webkit
 npm run test:browser
 python scripts/check_git.py
 ```
 
-浏览器测试访问真实 Release 图片，覆盖 Chromium/Firefox/WebKit 与 Chromium 移动设备模拟。
+集成测试使用独立 integration 构建，普通交互加载本地合成图片，六图并发交付测试访问真实测试 Release。
+正式构建使用 `GALLERY_PRODUCTION=1 npm run test:browser`（PowerShell 中用 `$env:GALLERY_PRODUCTION='1'`），
+全部图片请求访问真实 Release。两套测试覆盖 Chromium/Firefox/WebKit 与 Chromium 移动设备模拟。
 需网络；WebKit 引擎结果不等于真实 Safari，移动模拟不等于真实 iPhone 验收。
-`GALLERY_URL` 可指定已部署 Pages 站点进行相同测试；测试不写服务器，只在本机拦截故障请求。
+`GALLERY_URL` 可指定已部署 Pages 站点进行正式资源测试；测试不写服务器。
 测试报告、trace 与截图存于 test-results/ 与 playwright-report/；不提交图片，CI 上传为 artifact。
 
 Gallery CI 顺序执行检查、类型、Python/TS 单测、Schema 漂移、索引校验、构建和浏览器测试。
