@@ -66,6 +66,27 @@ class ImportTests(unittest.TestCase):
                 client.upload({'id': 1}, {'filename': '001.webp'})
             request.assert_not_called()
 
+    def test_retry_after_is_respected_before_another_request(self):
+        client = self.client()
+        limited, good = requests.Response(), requests.Response()
+        limited.status_code, good.status_code = 429, 200
+        limited.headers['Retry-After'] = '60'
+        clock = [100.0]
+        request_times = []
+
+        def wait():
+            clock[0] = max(clock[0], client.next_request_at)
+
+        def request(*args, **kwargs):
+            request_times.append(clock[0])
+            return limited if len(request_times) == 1 else good
+
+        with patch('scripts.import_upstream.time.time', side_effect=lambda: clock[0]), \
+             patch.object(client, 'wait_budget', side_effect=wait), \
+             patch.object(client.session, 'request', side_effect=request):
+            self.assertIs(client.request('GET', 'https://api.github.com/test'), good)
+        self.assertEqual(request_times, [100.0, 160.0])
+
 
 if __name__ == '__main__':
     unittest.main()

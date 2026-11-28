@@ -17,7 +17,7 @@
       "flaky": 0
     }
   },
-  "pythonTests": 18,
+  "pythonTests": 19,
   "typescriptTests": 4,
   "source": "local production and isolated integration builds",
   "imageRetries": [],
@@ -28,5 +28,8 @@
     "production-mobile-album.png",
     "production-chromium-preview.png",
     "production-mobile-preview.png"
+  ],
+  "additionalChecks": [
+    "940px desktop layout retains six columns (Chromium)"
   ]
 }

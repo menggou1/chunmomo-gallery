@@ -41,6 +41,10 @@ test('production contains only real albums and compact required controls', async
     if (info.project.name !== 'mobile') {
       const columns = await page.locator('.album-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length);
       expect(columns).toBe(6);
+      const viewport = page.viewportSize()!;
+      await page.setViewportSize({ width: 940, height: 709 });
+      expect(await page.locator('.album-grid').evaluate(el => getComputedStyle(el).gridTemplateColumns.split(' ').length)).toBe(6);
+      await page.setViewportSize(viewport);
     }
   } else await expect(page.getByText('暂无相册', { exact: true })).toBeVisible();
   await page.screenshot({ path: `test-results/production-${info.project.name}-home.png`, fullPage: false });

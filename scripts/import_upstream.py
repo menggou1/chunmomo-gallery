@@ -72,11 +72,23 @@ class BatchGitHub(GitHub):
         return True
 
     def request(self, method, url, **kwargs):
+        attempt = 0
         while True:
             self.wait_budget()
-            response = super().request(method, url, **kwargs)
-            if not self.rate_limited(response):
+            try:
+                response = self.session.request(method, url, timeout=(15, 120), **kwargs)
+            except requests.RequestException:
+                if attempt >= self.retries:
+                    raise RuntimeError('GitHub network request failed; checkpoint preserved') from None
+                time.sleep(min(2 ** attempt, 8))
+                attempt += 1
+                continue
+            if self.rate_limited(response):
+                continue
+            if response.status_code not in (500, 502, 503, 504) or attempt >= self.retries:
                 return response
+            time.sleep(min(2 ** attempt, 8))
+            attempt += 1
 
     def assets(self, release):
         if release['id'] not in self.cached:
