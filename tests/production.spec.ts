@@ -22,6 +22,8 @@ test('production contains only real albums and compact required controls', async
   const catalog = parseCatalog(await (await page.request.get('data/albums.json')).json());
   await page.goto('./');
   await expect(page.locator('.brand')).toHaveText('Chunmomo Gallery');
+  await expect(page.locator('.toolbar [role="status"]')).toHaveText(
+    `${catalog.albums.length} 本相册 · ${catalog.albums.reduce((sum, album) => sum + album.imageCount, 0)} 张图片`);
   await expect(page.locator('.hero,.brand-mark,.collection-note')).toHaveCount(0);
   expect(catalog.albums.every(a => !a.tags.includes('合成作品') && Number(a.id) < 900000)).toBe(true);
   await expect(page.locator('.filter')).toHaveCount(new Set(catalog.albums.flatMap(a => a.tags)).size);
@@ -75,6 +77,9 @@ test('real data search, sorting, favorites, history, aspect ratio and preview', 
   await expect(page.locator('.album-card')).toHaveCount(1);
   await page.getByRole('link', { name: `打开相册 ${album.name}`, exact: true }).click();
   await expect(page.locator('.photo')).toHaveCount(album.imageCount);
+  await expect(page.locator('.album-heading .album-number')).toHaveText(album.id);
+  await expect(page.locator('.album-heading h1')).toHaveText(album.name);
+  await expect(page.locator('.album-heading .muted')).toHaveText(`${album.imageCount} 张图片`);
   await expect(page.locator('.header')).toBeHidden();
   await expect(page.locator('.provenance,figcaption,.album-heading .favorite')).toHaveCount(0);
   const image = page.locator('.photo img').first();

@@ -1,0 +1,21 @@
+{
+  "verifiedAt": "2026-11-28T12:41:10+00:00",
+  "sourceCommit": "a0b06351b2d871ec0e50cfcac251af224487b8f1",
+  "baselineCommit": "a03df355328e2b62f46ffd5a2a0e8c891ca1aedc",
+  "registryAlbums": 227,
+  "existingRegistriesUnchanged": 168,
+  "existingAlbumIndexesUnchanged": 160,
+  "allIndexedBindingsMatch": true,
+  "pendingAlbums": [],
+  "stalledUploads": 0,
+  "emptyAlbums": 0,
+  "newIndexedAlbumsSinceBaseline": 67,
+  "importProcess": {
+    "running": false,
+    "exitCode": "not retained by original execution session",
+    "finalProgressAlbums": 169,
+    "finalProgressImages": 9219,
+    "allVerified": true
+  },
+  "method": "Existing bindings byte-compared with baseline; every indexed filename bound to its SHA-256 in registry; complete source/remote reconciliation independently passed."
+}

@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 1,
+  "id": "233",
+  "name": "蠢沫沫 – NO.233 海风 [19P-162MB]",
+  "releaseTag": "album-233",
+  "cover": "001.webp",
+  "imageCount": 19,
+  "totalBytes": 2849166,
+  "tags": [],
+  "provenance": {
+    "redistributable": true,
+    "source": "https://github.com/yanxiangrong/chunmomo/tree/a0b06351b2d871ec0e50cfcac251af224487b8f1/%E8%A0%A2%E6%B2%AB%E6%B2%AB/%E8%A0%A2%E6%B2%AB%E6%B2%AB%20%E2%80%93%20NO.233%20%E6%B5%B7%E9%A3%8E%20%5B19P-162MB%5D",
+    "license": "授权见 README",
+    "author": "不署名",
+    "evidence": "https://github.com/menggou1/chunmomo-gallery/blob/dev/README.md#资源发布授权记录"
+  },
+  "images": [
+    {
+      "filename": "001.webp",
+      "order": 1,
+      "width": 1600,
+      "height": 2400,
+      "bytes": 274376,
+      "sha256": "30d3acf9a97a049b592e20440ae1543022426772b9090ff8a3baa6e71d9c086e",
+      "format": "webp"
+    },
+    {
+      "filename": "002.webp",
+      "order": 2,
+      "width": 1600,
+      "height": 2400,
+      "bytes": 218162,
+      "sha256": "6fdef1d07b7d3bb55a8045257a4ce3c334aa7ec4f077599751c5543f0926f9bc",
+      "format": "webp"
+    },
+    {
+      "filename": "003.webp",
+      "order": 3,
+      "width": 1600,
+      "height": 1067,
+      "bytes": 114652,
+      "sha256": "4fefd25859f06389cc877168dc8865aaa09c387c8f5c4f975186bdb9f8a07d3b",
+      "format": "webp"
+    },
+    {
+      "filename": "004.webp",
+      "order": 4,
+      "width": 1600,
+      "height": 1067,
+      "bytes": 89960,
+      "sha256": "4eaf9a32a6c47ce03b46a934192e2ac8ccbf17d8749c6fe3b79e8aa5d21bd95f",
+      "format": "webp"
+    },
+    {
+      "filename": "005.webp",
+      "order": 5,
+      "width": 1600,
+      "height": 2400,
+      "bytes": 191894,
+      "sha256": "e68389d8a9d748a969d1b517e18642ef159f55be54070a3d0c9a564ebae11b88",
+      "format": "webp"
+    },
+    {
+      "filename": "006.webp",
+      "order": 6,
+      "width": 1600,
+      "height": 2400,
+      "bytes": 342948,
+      "sha256": "d271c2fac226bf6e8f7fa1c5f353ab47bdd251af0436969f5a49adf76a0b5e32",
+      "format": "webp"
+    },
+    {
+      "filename": "007.webp",
+      "order": 7,
+      "width": 1600,
+      "height": 1067,
+      "bytes": 80764,
+      "sha256": "dad6c0968f96218c2cbe4e2938362325175ce368cf2bfa9f19759fcb0394f43a",
+      "format": "webp"
+    },
+    {
+      "filename": "008.webp",
+      "order": 8,
+      "width": 1600,
+      "height": 2400,
+      "bytes": 290890,
+      "sha256": "feb5c969d2062ff2a265b3f982fbd3f9821ea34eb3202445d19442938400a86b",
+      "format": "webp"
+    },
+    {
+      "filename": "009.webp",
+      "order": 9,
+      "width": 1600,
+      "height": 1067,
+      "bytes": 96864,
+      "sha256": "8df1cfa10618117c2db6fdf319a79e861643a9696da879e3c29c98dec3f23f68",
+      "format": "webp"
+    },
+    {
+      "filename": "010.webp",
+      "order": 10,
+      "width": 1600,
+      "height": 1067,
+      "bytes": 83746,
+      "sha256": "8663f2ec63ab8ccfb9c30455828be3c70e923d81369b5a9998de07dc2c0614ee",
+      "format": "webp"
+    },
+    {
+      "filename": "011.webp",
+      "order": 11,
+      "width": 1600,
+      "height": 2400,
+      "bytes": 233258,
+      "sha256": "2b533ae6fc38f3d03afe1e73e23479dc8639e28e6bc9b74246b1c794874f056d",
+      "format": "webp"
+    },
+    {
+      "filename": "012.webp",
+      "order": 12,
+      "width": 1600,
+      "height": 1067,
+      "bytes": 136932,
+      "sha256": "f4bb6b9f7f729642d29e4ac9740232f792b0f2499c005e500bfe4a2202c94b10",
+      "format": "webp"
+    },
+    {
+      "filename": "013.webp",
+      "order": 13,
+      "width": 1600,
+      "height": 2400,
+      "bytes": 128892,
+      "sha256": "6a5576eee1dde1bc9998f14771456e84c272976f48a17e25600be14fe436385e",
+      "format": "webp"
+    },
+    {
+      "filename": "014.webp",
+      "order": 14,
+      "width": 1600,
+      "height": 2400,
+      "bytes": 91798,
+      "sha256": "b12a33e27676799098f05a4b58a985195a776d745cf0595617208e07f1ef6cbf",
+      "format": "webp"
+    },
+    {
+      "filename": "015.webp",
+      "order": 15,
+      "width": 1600,
+      "height": 1067,
+      "bytes": 85824,
+      "sha256": "314d46e9f4891bda5c736b2843194fd48dd03b77d5d2ee89d630f78a96207506",
+      "format": "webp"
+    },
+    {
+      "filename": "016.webp",
+      "order": 16,
+      "width": 1600,
+      "height": 1067,
+      "bytes": 49370,
+      "sha256": "fb73194b2c2bd21cd4822b5df246d1e253e395b50273c1aeb153c87d05197e69",
+      "format": "webp"
+    },
+    {
+      "filename": "017.webp",
+      "order": 17,
+      "width": 1600,
+      "height": 2400,
+      "bytes": 202252,
+      "sha256": "0afa2713692860da0786fa88b1f84a32f8484b2246e33c2cf2c29fb35a325c97",
+      "format": "webp"
+    },
+    {
+      "filename": "018.webp",
+      "order": 18,
+      "width": 1600,
+      "height": 1067,
+      "bytes": 78650,
+      "sha256": "3af7adb7b73409293e9189e6f72d4d1b0582d8d6ccf12a6454267a6479ed475b",
+      "format": "webp"
+    },
+    {
+      "filename": "019.webp",
+      "order": 19,
+      "width": 1600,
+      "height": 1067,
+      "bytes": 57934,
+      "sha256": "50d5e53115e33185d41ed73bf839ce6df1bbb63463f4762ca0f9ce30bdf3115d",
+      "format": "webp"
+    }
+  ]
+}

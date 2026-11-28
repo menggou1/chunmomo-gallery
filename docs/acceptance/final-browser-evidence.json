@@ -1,0 +1,42 @@
+{
+  "local": {
+    "integration": {
+      "startTime": "2026-11-28T12:38:46.115Z",
+      "duration": 36694.015,
+      "expected": 28,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "production": {
+      "startTime": "2026-11-28T12:39:59.750Z",
+      "duration": 106719.436,
+      "expected": 8,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  },
+  "imageRetries": [
+    {
+      "type": "image-retry",
+      "description": "蠢沫沫 - NO.001 8.6死库水[47P-482.9M] · 002.webp"
+    },
+    {
+      "type": "image-retry",
+      "description": "蠢沫沫 - NO.001 8.6死库水[47P-482.9M] · 002.webp"
+    }
+  ],
+  "pythonTests": 19,
+  "typescriptTests": 4,
+  "index": {
+    "schemaVersion": 1,
+    "repository": "menggou1/chunmomo-gallery",
+    "updatedAt": "2026-11-28T12:30:38Z",
+    "albumCount": 227,
+    "imageCount": 11546,
+    "totalBytes": 2091270094,
+    "uniqueImageCount": 10492
+  },
+  "source": "complete local production index and isolated integration build"
+}

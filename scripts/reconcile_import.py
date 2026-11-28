@@ -1,6 +1,8 @@
 """Reconcile source positions, local metadata and every existing Release attachment."""
 from pathlib import Path
+import argparse
 from concurrent.futures import ThreadPoolExecutor
+from urllib.parse import quote
 
 from gallery.contracts import read, write, validate_tree
 from gallery.github import GitHub
@@ -9,8 +11,14 @@ from scripts.import_upstream import download
 
 
 def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument('--require-complete', action='store_true')
+    args = parser.parse_args()
     inventory = read('resources/upstream-inventory.json')
-    validate_tree('public/data')
+    authorization = read('resources/authorizations/upstream-2026-11-28.json')
+    if not authorization.get('redistributable') or inventory['commit'] not in authorization.get('scope', ''):
+        raise SystemExit('README authorization record does not cover this source snapshot')
+    totals = validate_tree('public/data')
     indexed = {a['id'] for a in read('public/data/albums.json')['albums']}
     client = GitHub('menggou1/chunmomo-gallery')
     releases = {}
@@ -68,6 +76,10 @@ def main():
             images = [{k: v for k, v in i.items() if not k.startswith('_')} for i in album['images']]
             if local['images'] != images or local['name'] != source['name'] or local['totalBytes'] != source['bytes']:
                 result['issues'].append('Index differs from original source order/metadata')
+            provenance = local['provenance']
+            expected_source = f"https://github.com/{inventory['repository']}/tree/{inventory['commit']}/{quote(source['directory'])}"
+            if provenance['source'] != expected_source or any(provenance[k] != authorization[k] for k in ('license', 'author', 'evidence')):
+                result['issues'].append('Source or README authorization reference mismatch')
         result['status'] = 'complete' if not result['missing'] and not result['extra'] and not result['issues'] else 'partial'
         if not any(a['state'] == 'uploaded' for a in assets.values()):
             result['status'] = 'empty-release'
@@ -80,8 +92,22 @@ def main():
               'originalNumberGaps': sorted(set(range(1, 236)) - {int(a['id']) for a in inventory['albums']}),
               'completeAlbums': sum(a['status'] == 'complete' for a in results),
               'verifiedAttachments': sum(a['verifiedAttachments'] for a in results), 'albums': results}
+    expected_ids = {a['id'] for a in inventory['albums']}
+    expected_tags = {'album-' + ident for ident in expected_ids}
+    report['unexpectedResourceReleases'] = sorted(tag for tag in releases
+        if tag.startswith('album-') and tag not in expected_tags
+        and not (tag[6:].isdigit() and int(tag[6:]) >= 900000))
+    report['indexTotals'] = totals
+    report['authorizationEvidence'] = authorization['evidence']
+    report['complete'] = (report['completeAlbums'] == inventory['albumCount']
+                          and not report['unexpectedResourceReleases']
+                          and indexed == expected_ids
+                          and totals['images'] == inventory['fileCount']
+                          and totals['bytes'] == report['sourceBytes'])
     write('docs/acceptance/import-reconciliation.json', report)
     print({k: v for k, v in report.items() if k != 'albums'})
+    if args.require_complete and not report['complete']:
+        raise SystemExit('Import remains incomplete; see reconciliation report')
 
 
 if __name__ == '__main__':
