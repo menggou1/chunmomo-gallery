@@ -67,6 +67,8 @@ class GitHub:
         release = self.checked(response)
         if not release["prerelease"] or release.get("draft"):
             raise ValueError(f"{tag} must be a published prerelease")
+        if title and release["name"] != title:
+            raise ValueError(f"{tag} already belongs to a different album title; refusing to repurpose it")
         return release
 
     def assets(self, release):

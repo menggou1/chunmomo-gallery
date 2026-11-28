@@ -12,6 +12,8 @@ from gallery.github import GitHub
 args = parser().parse_args(["rebuild", ".test-data/albums", "--retries", "0"])
 client = GitHub(args.repository, retries=0)
 release = client.release("album-002")
+if "015.jpg" in client.assets(release):
+    raise SystemExit("Fixture already completed. This one-time acceptance requires the original 14-image fixture.")
 blocked = release["upload_url"].split("{")[0]
 real_post = client.session.post
 before = {str(p): hashlib.sha256(p.read_bytes()).hexdigest() for p in Path(args.output).rglob("*.json")}

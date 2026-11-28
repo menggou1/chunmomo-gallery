@@ -59,6 +59,7 @@ PID 锁为 state 下 `.operation.lock`，崩溃后先确认对应进程已退出
 工具创建 `album-023` Pre-release，Title 为 `023 原有相册名称`，正文记录授权依据。
 已有普通 Release 或 draft 会被拒绝；相同附件先逐字节下载核对 SHA 和大小，匹配则跳过。
 相同附件名但不同内容直接停止，绝不 clobber。无删除和覆盖命令，破坏性动作不在 CLI 支持范围内。
+已有 Release 标题与本地相册身份不符也会拒绝，避免将同编号相册改作其他作品。
 重试瞬时网络/429/5xx，上传超时先重新查询远程附件，避免重复 POST。
 分页查询全部附件；失败后非零退出并保留已上传附件/编号，再次运行原命令即可恢复。
 已经上传但索引未更新的附件是预期中间状态。
@@ -66,6 +67,7 @@ PID 锁为 state 下 `.operation.lock`，崩溃后先确认对应进程已退出
 正式索引在整批校验通过后暂存生成、自检并切换。若出现 `data.previous`，先检查当前 data 与
 previous 的完整性；恢复完整的一份后再继续，不要让工具静默覆盖恢复材料。
 stdout 输出 JSON 汇总，stderr 输出逐附件操作；`--log` 保存无凭据的 JSON 结果。
+无内容变化的重复执行保留既有索引字节与 updatedAt，仍会重新校验远程附件。
 
 认证依次读取 GH_TOKEN/GITHUB_TOKEN、`gh auth token`、Git HTTPS credential helper。
 Token 仅留进程内，最低需要目标仓库 contents 写权限，不写源码、日志、前端或索引。

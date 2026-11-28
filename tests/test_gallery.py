@@ -90,8 +90,10 @@ class ResourceTests(unittest.TestCase):
         result = run(self.args(), client)
         self.assertEqual(result["uploaded"], 4)
         self.assertEqual(result["existing"], 2)
+        before = {p.relative_to(self.output): p.read_bytes() for p in self.output.rglob('*.json')}
         result = run(self.args(), client)
         self.assertEqual((result["uploaded"], result["existing"]), (0, 6))
+        self.assertEqual(before, {p.relative_to(self.output): p.read_bytes() for p in self.output.rglob('*.json')})
         self.assertEqual(validate_tree(self.output)["uniqueImages"], 6)
 
     def test_dry_run_no_state_index_or_network(self):
@@ -155,6 +157,15 @@ class ResourceTests(unittest.TestCase):
                     self.fail("Lock should have rejected a second writer")
         self.assertFalse((self.state / ".operation.lock").exists())
 
+    def test_full_rebuild_repairs_corrupt_manifest(self):
+        client = MemoryGitHub()
+        run(self.args(), client)
+        manifest = read(self.output / "manifest.json")
+        manifest["imageCount"] = 999
+        write(self.output / "manifest.json", manifest)
+        result = run(self.args(), client)
+        self.assertEqual(result["index"]["images"], 6)
+
 
 class TransportTests(unittest.TestCase):
     def client(self):
@@ -190,6 +201,19 @@ class TransportTests(unittest.TestCase):
             with self.assertRaisesRegex(ValueError, "conflict"):
                 client.upload({"upload_url": "https://uploads.github.com/test"}, {"filename": "001.jpg"})
             post.assert_not_called()
+
+    def test_existing_release_cannot_be_repurposed_or_promoted(self):
+        client = self.client()
+        response = requests.Response()
+        response.status_code = 200
+        response._content = b'{"prerelease": true, "draft": false, "name": "001 Original"}'
+        with patch.object(client, "request", return_value=response):
+            with self.assertRaisesRegex(ValueError, "different album"):
+                client.release("album-001", title="001 Different")
+        response._content = b'{"prerelease": false, "draft": false, "name": "001 Original"}'
+        with patch.object(client, "request", return_value=response):
+            with self.assertRaisesRegex(ValueError, "prerelease"):
+                client.release("album-001")
 
 
 if __name__ == "__main__":

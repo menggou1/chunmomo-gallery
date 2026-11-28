@@ -1,0 +1,26 @@
+{
+  "id": 46123385128,
+  "url": "https://github.com/menggou1/chunmomo-gallery/actions/runs/46123385128",
+  "headSha": "8a4c327dc553d19d2313ed9ad221cfcdd6ab270f",
+  "conclusion": "success",
+  "artifacts": [
+    {
+      "name": "browser-evidence",
+      "id": 15254921318,
+      "size": 4387332
+    },
+    {
+      "name": "github-pages",
+      "id": 15254502079,
+      "size": 49834
+    }
+  ],
+  "browserStats": {
+    "startTime": "2026-11-28T07:56:03.910Z",
+    "duration": 21150.668999999998,
+    "expected": 24,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

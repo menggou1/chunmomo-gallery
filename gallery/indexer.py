@@ -5,6 +5,8 @@ import tempfile
 from datetime import datetime, timezone
 from pathlib import Path
 
+from jsonschema import ValidationError
+
 from .contracts import read, validate, validate_tree, write
 
 
@@ -27,6 +29,19 @@ def publish(root, repository, albums, full=False):
             merged[album["id"]] = clean
         timestamp = datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")
         ordered = sorted(merged.values(), key=lambda a: int(a["id"]))
+        # Remote verification on a no-op sync must not churn catalog timestamps or bytes.
+        try:
+            existing_totals = validate_tree(root)
+        except (ValueError, ValidationError, OSError):
+            existing_totals = None
+        if existing_totals is not None:
+            previous = read(root / "albums.json")
+            summaries = [{k: v for k, v in a.items() if k not in ("images", "schemaVersion")} for a in ordered]
+            if previous["repository"] == repository and previous["albums"] == summaries and all(
+                (root / "albums" / f"{a['id']}.json").exists()
+                and read(root / "albums" / f"{a['id']}.json") == a for a in ordered
+            ):
+                return existing_totals
         (staging / "albums").mkdir()
         for album in ordered:
             write(staging / "albums" / f"{album['id']}.json", album)
