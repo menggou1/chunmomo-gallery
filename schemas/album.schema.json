@@ -1,0 +1,143 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "id": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{3,}$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "releaseTag": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^album-\\d{3,}$"
+    },
+    "cover": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{3,}\\.(jpg|png|webp|gif|avif)$"
+    },
+    "imageCount": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "totalBytes": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "tags": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "provenance": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "redistributable": {
+          "const": true
+        },
+        "source": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": "string",
+          "minLength": 1
+        },
+        "author": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "redistributable",
+        "source",
+        "license",
+        "author",
+        "evidence"
+      ]
+    },
+    "images": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "filename": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{3,}\\.(jpg|png|webp|gif|avif)$"
+          },
+          "order": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "width": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "height": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "bytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "sha256": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "format": {
+            "enum": [
+              "jpg",
+              "png",
+              "webp",
+              "gif",
+              "avif"
+            ]
+          }
+        },
+        "required": [
+          "filename",
+          "order",
+          "width",
+          "height",
+          "bytes",
+          "sha256",
+          "format"
+        ]
+      },
+      "minItems": 1
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "releaseTag",
+    "cover",
+    "imageCount",
+    "totalBytes",
+    "tags",
+    "provenance",
+    "images"
+  ]
+}

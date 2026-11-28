@@ -4,7 +4,36 @@
 
 ## 项目简介
 
-本项目基于上游仓库进行独立重构，计划实现自动化资源索引、图片分类、按需加载及现代化浏览界面，并建立规范的项目维护与版本发布机制。
+本项目基于上游仓库进行独立重构，使用 TypeScript + Vite 构建静态前端、Python 管理资源与生成 JSON 索引，图片作为独立附件存放于 GitHub Releases，前端部署于 GitHub Pages。不需要后端、数据库或第三方云存储。
+
+## 浏览与开发
+
+- [在线图库](https://menggou1.github.io/chunmomo-gallery/)：当前为经 CI 验证的 dev 预览，展示两本原创合成作品，不是程序正式发行版。
+- 支持相册搜索、排序与分类、按需加载、图片预览和键盘切换、移动端、失败重试、深浅主题、本地收藏与浏览记录。
+- 图片资源 Release 使用 Pre-release；程序正式版本使用普通 Release，当前尚未发布程序正式版本。
+- 首页只加载相册总索引，详情图片索引按需获取；运行时不查询 GitHub API，不包含写入 Token。
+
+```powershell
+npm ci
+python -m pip install -r requirements-dev.txt
+npm run dev
+```
+
+需要 Node 24+、Python 3.11+。本地打开 `http://127.0.0.1:5173/chunmomo-gallery/`。
+
+## 文档与验证
+
+- [架构说明](docs/ARCHITECTURE.md)
+- [索引契约与版本机制](docs/INDEX.md)
+- [资源管理 CLI 手册](docs/RESOURCES.md)
+- [开发、分支与 CI 指南](CONTRIBUTING.md)
+- [实施计划](docs/PLAN.md)
+- [实际验收及限制](docs/acceptance/2026-11-28.md)
+- [保留的原技术验证页面](https://menggou1.github.io/chunmomo-gallery/legacy/image-smoke.html)
+
+资源管理默认只增不覆盖：上传和逐附件下载 SHA 校验全部成功后才更新索引。
+第三方资源必须有明确合法再分发授权；本次没有抓取或上传上游图片。
+旧验证页的“多图”按钮仍是同一图片重复展示，仅供历史对照；当前 CI 使用两个 Release 中六个不同图片附件并发解码，不能用旧页面结果替代独立资源验收。
 
 ## 资源来源
 

@@ -2,9 +2,6 @@ name: Release image smoke test
 
 on:
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths: ['.github/workflows/release-image-test.yml']
 
 permissions:
   contents: write
@@ -31,7 +28,7 @@ jobs:
           TARGET_SHA: ${{ github.sha }}
         run: |
           if gh release view assets-test-v0.0.1 >/dev/null 2>&1; then
-            gh release upload assets-test-v0.0.1 test-image.jpg --clobber
+            echo "Legacy release already exists; preserving immutable assets. Browser regression is covered by CI."
           else
             gh release create assets-test-v0.0.1 test-image.jpg --target "$TARGET_SHA" --prerelease --title "Image delivery test" --notes "Synthetic JPEG for testing release asset delivery. Not a production release."
           fi

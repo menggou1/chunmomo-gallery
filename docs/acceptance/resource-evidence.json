@@ -1,0 +1,78 @@
+{
+  "first-sync": {
+    "albums": 2,
+    "images": 28,
+    "duplicates": [],
+    "sharedHashes": [],
+    "uploaded": 28,
+    "existing": 0,
+    "index": {
+      "albums": 2,
+      "images": 28,
+      "bytes": 2130690,
+      "uniqueImages": 28
+    }
+  },
+  "idempotent-sync": {
+    "albums": 2,
+    "images": 28,
+    "duplicates": [],
+    "sharedHashes": [],
+    "uploaded": 0,
+    "existing": 28,
+    "index": {
+      "albums": 2,
+      "images": 28,
+      "bytes": 2130690,
+      "uniqueImages": 28
+    }
+  },
+  "failure-evidence": {
+    "injectedFailures": [
+      "album-002/015.jpg: injected HTTP 503"
+    ],
+    "error": "Upload failed: 015.jpg; rerun to resume",
+    "indexUnchanged": true,
+    "indexHashes": {
+      "public\\data\\albums.json": "4673157af67db6c7619d65a1437943fba97182e98638d8c51e0d63f4492e3d7b",
+      "public\\data\\manifest.json": "3bc1d40a0f49c1c5e6ac013755463c205cd05d945f33deee53c93c8a1348ab62",
+      "public\\data\\albums\\001.json": "269916fe68ec580ca4ac88f05e6758a4ed80713d85e1948a89a7e0ecc35e4300",
+      "public\\data\\albums\\002.json": "773a96e708f839d8cf2402fca1f65dc37294136cb66b3219aa9991701b9f8610"
+    }
+  },
+  "resume-sync": {
+    "albums": 2,
+    "images": 30,
+    "duplicates": [],
+    "sharedHashes": [],
+    "uploaded": 1,
+    "existing": 29,
+    "index": {
+      "albums": 2,
+      "images": 30,
+      "bytes": 2284693,
+      "uniqueImages": 30
+    }
+  },
+  "final-idempotent": {
+    "albums": 2,
+    "images": 30,
+    "duplicates": [],
+    "sharedHashes": [],
+    "uploaded": 0,
+    "existing": 30,
+    "index": {
+      "albums": 2,
+      "images": 30,
+      "bytes": 2284693,
+      "uniqueImages": 30
+    }
+  },
+  "final-verify": {
+    "albums": 2,
+    "images": 30,
+    "bytes": 2284693,
+    "uniqueImages": 30,
+    "verified": true
+  }
+}

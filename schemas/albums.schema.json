@@ -1,0 +1,112 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "updatedAt": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^\\d{4}-\\d\\d-\\d\\dT\\d\\d:\\d\\d:\\d\\dZ$"
+    },
+    "repository": {
+      "type": "string",
+      "minLength": 1,
+      "pattern": "^[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+$"
+    },
+    "albums": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{3,}$"
+          },
+          "name": {
+            "type": "string",
+            "minLength": 1
+          },
+          "releaseTag": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^album-\\d{3,}$"
+          },
+          "cover": {
+            "type": "string",
+            "minLength": 1,
+            "pattern": "^\\d{3,}\\.(jpg|png|webp|gif|avif)$"
+          },
+          "imageCount": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "totalBytes": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "tags": {
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "uniqueItems": true
+          },
+          "provenance": {
+            "type": "object",
+            "additionalProperties": false,
+            "properties": {
+              "redistributable": {
+                "const": true
+              },
+              "source": {
+                "type": "string",
+                "minLength": 1
+              },
+              "license": {
+                "type": "string",
+                "minLength": 1
+              },
+              "author": {
+                "type": "string",
+                "minLength": 1
+              },
+              "evidence": {
+                "type": "string",
+                "minLength": 1
+              }
+            },
+            "required": [
+              "redistributable",
+              "source",
+              "license",
+              "author",
+              "evidence"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "name",
+          "releaseTag",
+          "cover",
+          "imageCount",
+          "totalBytes",
+          "tags",
+          "provenance"
+        ]
+      }
+    }
+  },
+  "required": [
+    "schemaVersion",
+    "updatedAt",
+    "repository",
+    "albums"
+  ]
+}

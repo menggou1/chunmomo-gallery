@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Chunmomo Gallery · 图片加载测试</title>
+<style>
+:root{color-scheme:light dark;font-family:system-ui,sans-serif}body{max-width:960px;margin:40px auto;padding:0 20px}h1{font-size:1.6rem}button{padding:10px 16px;cursor:pointer;margin:4px;border:1px solid #888;border-radius:8px}article{border:1px solid #8886;border-radius:12px;padding:16px;overflow-wrap:anywhere}img{width:100%;height:auto;display:block;border-radius:8px}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:16px}pre{white-space:pre-wrap;overflow-wrap:anywhere}.pass{color:#16834d}.fail{color:#d33}
+</style></head>
+<body><h1>Chunmomo Gallery · 图片加载测试</h1><p>验证 GitHub Release JPG 附件在当前网页来源下的原生加载、解码、失败重试及响应式布局。仅使用合成测试图片。</p>
+<p>页面来源：<code id="origin"></code></p><button id="run">重新加载</button><button id="multi">多图展示（6 张）</button><button id="bad">模拟失败</button><button id="lazy">懒加载测试</button>
+<p id="summary" role="status"></p><div id="grid"></div><pre id="log" aria-live="polite"></pre>
+<script>
+const url='https://github.com/menggou1/chunmomo-gallery/releases/download/assets-test-v0.0.1/test-image.jpg';
+const grid=document.querySelector('#grid'),log=document.querySelector('#log'),summary=document.querySelector('#summary');
+document.querySelector('#origin').textContent=location.origin;
+let generation=0;
+function run(n=1, bad=false, lazy=false){
+ const g=++generation; grid.replaceChildren();log.textContent='';let ok=0,fail=0;summary.textContent='等待加载：'+n;
+ for(let i=0;i<n;i++){
+ const card=document.createElement('article'), title=document.createElement('p'), img=new Image(), retry=document.createElement('button');
+ title.textContent='测试 '+(i+1)+' · 等待加载';img.alt='合成测试图片 '+(i+1);img.width=640;img.height=360;img.loading=lazy?'lazy':'eager';retry.textContent='重试';retry.hidden=true;
+ if(lazy&&i===1)card.style.marginTop='110vh';
+ card.append(title,img,retry);grid.append(card);
+ let state='pending',attempt=0;
+ function load(invalid){
+ if(state==='ok')ok--;if(state==='fail')fail--;state='pending';retry.hidden=true;title.className='';title.textContent='测试 '+(i+1)+' · 等待加载';
+ const a=++attempt,start=performance.now();
+ function finish(success){if(g!==generation||a!==attempt||state!=='pending')return;state=success?'ok':'fail';if(success)ok++;else fail++;title.className=success?'pass':'fail';title.textContent=success?'PASS '+img.naturalWidth+' × '+img.naturalHeight:'FAIL';retry.hidden=success;summary.textContent='通过 '+ok+' / 失败 '+fail+' / 待完成 '+(n-ok-fail);log.textContent+=title.textContent+' | '+Math.round(performance.now()-start)+' ms\n';}
+ img.onload=()=>finish(img.naturalWidth===640&&img.naturalHeight===360);img.onerror=()=>finish(false);img.src=invalid?url.replace('test-image.jpg','nonexistent-test.jpg'):url;
+ }
+ retry.onclick=()=>load(false);load(bad);
+ }
+}
+document.querySelector('#run').onclick=()=>run();document.querySelector('#multi').onclick=()=>run(6);document.querySelector('#bad').onclick=()=>run(1,true);document.querySelector('#lazy').onclick=()=>run(2,false,true);run();
+</script></body></html>
