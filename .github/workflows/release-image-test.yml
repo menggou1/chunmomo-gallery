@@ -1,0 +1,37 @@
+name: Release image smoke test
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/release-image-test.yml']
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate synthetic JPEG
+        run: |
+          python -m pip install Pillow
+          python - <<'PY'
+          from PIL import Image, ImageDraw
+          im = Image.new("RGB", (640, 360), "#e8edf5")
+          d = ImageDraw.Draw(im)
+          d.rectangle((32, 32, 608, 328), outline="#345678", width=5)
+          d.text((64, 155), "Chunmomo Gallery - release image test", fill="#123456")
+          im.save("test-image.jpg", quality=90)
+          PY
+      - name: Publish test prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TARGET_SHA: ${{ github.sha }}
+        run: |
+          if gh release view assets-test-v0.0.1 >/dev/null 2>&1; then
+            gh release upload assets-test-v0.0.1 test-image.jpg --clobber
+          else
+            gh release create assets-test-v0.0.1 test-image.jpg --target "$TARGET_SHA" --prerelease --title "Image delivery test" --notes "Synthetic JPEG for testing release asset delivery. Not a production release."
+          fi
