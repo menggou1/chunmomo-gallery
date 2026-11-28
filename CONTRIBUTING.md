@@ -14,7 +14,7 @@ npm run dev
 `codex/<topic>` 或其他团队专题分支。功能测试通过后快进/合入 dev；不得将未验证功能直接推 main。
 PR、main 合并和程序正式 Release 由维护者单独决定，开发完成不自动执行。
 提交遵循 Conventional Commits，例如 `feat: add album viewer`，程序版本遵循 SemVer。
-当前 package 0.1.0 为未正式发布的开发版本。资源 album-* 始终为 Pre-release，不提升程序版本。
+程序版本采用 SemVer，当前版本为 1.0.0。资源 album-* 始终为 Pre-release，不提升程序版本。
 已经推送的资源标签不移动或复用。
 
 提交前运行：

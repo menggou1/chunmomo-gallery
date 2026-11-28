@@ -1,0 +1,482 @@
+{
+  "startedAt": "2026-11-28T13:15:32.714Z",
+  "target": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+  "expected": {
+    "filename": "001.webp",
+    "order": 1,
+    "width": 1600,
+    "height": 2401,
+    "bytes": 267292,
+    "sha256": "cad9e6815df4771960e52f2a3755f0c525e84b100e403bde1978410acc2657f3",
+    "format": "webp"
+  },
+  "timeoutMilliseconds": 90000,
+  "maxTrials": 3,
+  "appRetriesPerTrial": 1,
+  "trials": [
+    {
+      "trial": 1,
+      "mode": "application",
+      "startedAt": "2026-11-28T13:15:32.807Z",
+      "network": [
+        {
+          "kind": "request",
+          "at": 1795871734047,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "redirectedFrom": null
+        },
+        {
+          "kind": "response",
+          "at": 1795871734584,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "status": 302
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871734584,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "request",
+          "at": 1795871734584,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "redirectedFrom": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "response",
+          "at": 1795871735234,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "status": 200,
+          "bytes": 267292,
+          "sha256": "cad9e6815df4771960e52f2a3755f0c525e84b100e403bde1978410acc2657f3",
+          "matchesIndex": true
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871741524,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc"
+        }
+      ],
+      "dom": [
+        {
+          "kind": "load",
+          "at": 8403,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": "image-frame loading"
+        },
+        {
+          "kind": "decode.start",
+          "at": 8403,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": "image-frame loading"
+        },
+        {
+          "kind": "decode.success",
+          "at": 8487,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": "image-frame loading"
+        }
+      ],
+      "retries": 0,
+      "passed": true,
+      "dimensions": {
+        "width": 1600,
+        "height": 2401
+      },
+      "finishedAt": "2026-11-28T13:15:42.964Z"
+    },
+    {
+      "trial": 1,
+      "mode": "native-image",
+      "startedAt": "2026-11-28T13:15:42.969Z",
+      "network": [
+        {
+          "kind": "request",
+          "at": 1795871743680,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "redirectedFrom": null
+        },
+        {
+          "kind": "response",
+          "at": 1795871743963,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "status": 302
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871743963,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "request",
+          "at": 1795871743963,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "redirectedFrom": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "response",
+          "at": 1795871744377,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "status": 200,
+          "bytes": 267292,
+          "sha256": "cad9e6815df4771960e52f2a3755f0c525e84b100e403bde1978410acc2657f3",
+          "matchesIndex": true
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871744584,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc"
+        }
+      ],
+      "dom": [
+        {
+          "kind": "load",
+          "at": 1433,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": ""
+        },
+        {
+          "kind": "decode.start",
+          "at": 1434,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": ""
+        },
+        {
+          "kind": "decode.success",
+          "at": 1520,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": ""
+        }
+      ],
+      "retries": 0,
+      "passed": true,
+      "dimensions": {
+        "width": 1600,
+        "height": 2401
+      },
+      "finishedAt": "2026-11-28T13:15:44.839Z"
+    },
+    {
+      "trial": 2,
+      "mode": "application",
+      "startedAt": "2026-11-28T13:15:44.840Z",
+      "network": [
+        {
+          "kind": "request",
+          "at": 1795871745442,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "redirectedFrom": null
+        },
+        {
+          "kind": "response",
+          "at": 1795871745828,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "status": 302
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871745828,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "request",
+          "at": 1795871745828,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "redirectedFrom": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "response",
+          "at": 1795871746054,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "status": 200,
+          "bytes": 267292,
+          "sha256": "cad9e6815df4771960e52f2a3755f0c525e84b100e403bde1978410acc2657f3",
+          "matchesIndex": true
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871746055,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc"
+        }
+      ],
+      "dom": [
+        {
+          "kind": "load",
+          "at": 1350,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": "image-frame loading"
+        },
+        {
+          "kind": "decode.start",
+          "at": 1350,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": "image-frame loading"
+        },
+        {
+          "kind": "decode.success",
+          "at": 1552,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": "image-frame loading"
+        }
+      ],
+      "retries": 0,
+      "passed": true,
+      "dimensions": {
+        "width": 1600,
+        "height": 2401
+      },
+      "finishedAt": "2026-11-28T13:15:47.663Z"
+    },
+    {
+      "trial": 2,
+      "mode": "native-image",
+      "startedAt": "2026-11-28T13:15:47.664Z",
+      "network": [
+        {
+          "kind": "request",
+          "at": 1795871747994,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "redirectedFrom": null
+        },
+        {
+          "kind": "response",
+          "at": 1795871748293,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "status": 302
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871748293,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "request",
+          "at": 1795871748293,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "redirectedFrom": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "response",
+          "at": 1795871748615,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "status": 200,
+          "bytes": 267292,
+          "sha256": "cad9e6815df4771960e52f2a3755f0c525e84b100e403bde1978410acc2657f3",
+          "matchesIndex": true
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871750826,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc"
+        }
+      ],
+      "dom": [
+        {
+          "kind": "load",
+          "at": 3030,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": ""
+        },
+        {
+          "kind": "decode.start",
+          "at": 3030,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": ""
+        },
+        {
+          "kind": "decode.success",
+          "at": 3030,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": ""
+        }
+      ],
+      "retries": 0,
+      "passed": true,
+      "dimensions": {
+        "width": 1600,
+        "height": 2401
+      },
+      "finishedAt": "2026-11-28T13:15:51.067Z"
+    },
+    {
+      "trial": 3,
+      "mode": "application",
+      "startedAt": "2026-11-28T13:15:51.068Z",
+      "network": [
+        {
+          "kind": "request",
+          "at": 1795871751943,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "redirectedFrom": null
+        },
+        {
+          "kind": "response",
+          "at": 1795871752228,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "status": 302
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871752228,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "request",
+          "at": 1795871752228,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "redirectedFrom": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "response",
+          "at": 1795871752852,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "status": 200,
+          "bytes": 267292,
+          "sha256": "cad9e6815df4771960e52f2a3755f0c525e84b100e403bde1978410acc2657f3",
+          "matchesIndex": true
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871756008,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc"
+        }
+      ],
+      "dom": [
+        {
+          "kind": "load",
+          "at": 4753,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": "image-frame loading"
+        },
+        {
+          "kind": "decode.start",
+          "at": 4754,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": "image-frame loading"
+        },
+        {
+          "kind": "decode.success",
+          "at": 4839,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": "image-frame loading"
+        }
+      ],
+      "retries": 0,
+      "passed": true,
+      "dimensions": {
+        "width": 1600,
+        "height": 2401
+      },
+      "finishedAt": "2026-11-28T13:15:57.161Z"
+    },
+    {
+      "trial": 3,
+      "mode": "native-image",
+      "startedAt": "2026-11-28T13:15:57.163Z",
+      "network": [
+        {
+          "kind": "request",
+          "at": 1795871758390,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "redirectedFrom": null
+        },
+        {
+          "kind": "response",
+          "at": 1795871758843,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp",
+          "status": 302
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871758843,
+          "url": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "request",
+          "at": 1795871758844,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "redirectedFrom": "https://github.com/menggou1/chunmomo-gallery/releases/download/album-002/001.webp"
+        },
+        {
+          "kind": "response",
+          "at": 1795871759415,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc",
+          "status": 200,
+          "bytes": 267292,
+          "sha256": "cad9e6815df4771960e52f2a3755f0c525e84b100e403bde1978410acc2657f3",
+          "matchesIndex": true
+        },
+        {
+          "kind": "requestfinished",
+          "at": 1795871760687,
+          "url": "https://release-assets.githubusercontent.com/github-production-release-asset/1475313602/2db39f60-e471-430b-8684-eebef8a89cfc"
+        }
+      ],
+      "dom": [
+        {
+          "kind": "load",
+          "at": 3272,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": ""
+        },
+        {
+          "kind": "decode.start",
+          "at": 3272,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": ""
+        },
+        {
+          "kind": "decode.success",
+          "at": 3272,
+          "width": 1600,
+          "height": 2401,
+          "complete": true,
+          "className": ""
+        }
+      ],
+      "retries": 0,
+      "passed": true,
+      "dimensions": {
+        "width": 1600,
+        "height": 2401
+      },
+      "finishedAt": "2026-11-28T13:16:01.010Z"
+    }
+  ],
+  "allPassed": true,
+  "finishedAt": "2026-11-28T13:16:01.078Z"
+}

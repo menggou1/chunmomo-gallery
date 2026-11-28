@@ -1,0 +1,41 @@
+{
+  "stats": {
+    "startTime": "2026-11-28T13:16:15.636Z",
+    "duration": 81746.324,
+    "expected": 7,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 1
+  },
+  "maxTestRetries": 1,
+  "failedAttempts": [
+    {
+      "project": "webkit",
+      "retry": 0,
+      "status": "failed",
+      "reason": "TCP connection to Pages timed out while apiRequestContext.get requested data/albums.json; before page script execution"
+    }
+  ],
+  "allTestsEventuallyPassed": true,
+  "rawReport": ".gallery/retest-live-f15-browser.json",
+  "assertionsUnchanged": true,
+  "evidenceLimit": "Connection-timeout screenshot/trace were overwritten by the subsequent local reporter; full original JSON with request log, error stack and retry results is preserved separately. All six independent cover diagnosis traces/screenshots remain available.",
+  "localV1": {
+    "integration": {
+      "startTime": "2026-11-28T13:18:40.957Z",
+      "duration": 29220.295,
+      "expected": 28,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    },
+    "production": {
+      "startTime": "2026-11-28T13:19:11.239Z",
+      "duration": 71843.553,
+      "expected": 8,
+      "skipped": 0,
+      "unexpected": 0,
+      "flaky": 0
+    }
+  }
+}
